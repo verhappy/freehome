@@ -5,16 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇪 SE 01 - hellok
-  type: vmess
-  server: 62.93.166.184
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 138.199.55.243
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 - name: 🇸🇪 SE 02 - hellok
   type: vmess
   server: 62.93.166.184
@@ -41,12 +37,16 @@ proxies:
     headers:
       Host: ws.dhafhdtjdti.site
 - name: 🇸🇪 SE 04 - hellok
-  type: ss
-  server: 138.199.55.243
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 62.93.166.184
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇸🇪 SE 05 - hellok
   type: vmess
   server: 62.93.166.184
@@ -68,7 +68,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇸🇪 SE 07 - hellok
   type: vless
   server: ws.dhafhdtjdti.site
@@ -96,6 +96,39 @@ proxies:
     path: /vless
     headers:
       Host: 5.178.109.174
+- name: 🇸🇪 SE 09 - hellok
+  type: vmess
+  server: 62.93.166.184
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇪 SE 10 - hellok
+  type: vmess
+  server: 62.93.166.184
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇪 SE 11 - hellok
+  type: vmess
+  server: 62.93.166.184
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -109,6 +142,9 @@ proxy-groups:
   - 🇸🇪 SE 06 - hellok
   - 🇸🇪 SE 07 - hellok
   - 🇸🇪 SE 08 - hellok
+  - 🇸🇪 SE 09 - hellok
+  - 🇸🇪 SE 10 - hellok
+  - 🇸🇪 SE 11 - hellok
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -122,5 +158,8 @@ proxy-groups:
   - 🇸🇪 SE 06 - hellok
   - 🇸🇪 SE 07 - hellok
   - 🇸🇪 SE 08 - hellok
+  - 🇸🇪 SE 09 - hellok
+  - 🇸🇪 SE 10 - hellok
+  - 🇸🇪 SE 11 - hellok
 rules:
 - MATCH,PROXIES
