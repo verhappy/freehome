@@ -4,30 +4,31 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇱🇰 LK 01 - hellok
+- name: 🇷🇺 俄罗斯 (Russia) 01 - hellok
   type: vless
-  server: 8.6.112.86
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  server: 5.23.53.44
+  port: 443
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: baza221.wba-pn.ru
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: free.nadun.store
+      Host: 5.23.53.44
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇱🇰 LK 01 - hellok
+  - 🇷🇺 俄罗斯 (Russia) 01 - hellok
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇱🇰 LK 01 - hellok
+  - 🇷🇺 俄罗斯 (Russia) 01 - hellok
 rules:
 - MATCH,PROXIES
