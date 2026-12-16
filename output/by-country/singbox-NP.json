@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇳🇵 NP 01 - hellok",
+        "🇳🇵 NP 02 - hellok",
+        "🇳🇵 NP 03 - hellok",
+        "🇳🇵 NP 04 - hellok",
+        "🇳🇵 NP 05 - hellok",
+        "🇳🇵 NP 06 - hellok",
+        "🇳🇵 NP 07 - hellok",
+        "🇳🇵 NP 08 - hellok"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇳🇵 NP 01 - hellok",
+        "🇳🇵 NP 02 - hellok",
+        "🇳🇵 NP 03 - hellok",
+        "🇳🇵 NP 04 - hellok",
+        "🇳🇵 NP 05 - hellok",
+        "🇳🇵 NP 06 - hellok",
+        "🇳🇵 NP 07 - hellok",
+        "🇳🇵 NP 08 - hellok"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}

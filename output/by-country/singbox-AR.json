@@ -6,16 +6,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇱🇹 LT 01 - hellok",
-        "🇱🇹 LT 02 - hellok"
+        "🇦🇷 AR 01 - hellok",
+        "🇦🇷 AR 02 - hellok"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇱🇹 LT 01 - hellok",
-        "🇱🇹 LT 02 - hellok"
+        "🇦🇷 AR 01 - hellok",
+        "🇦🇷 AR 02 - hellok"
       ],
       "url": "https://www.google.com/generate_204"
     },
