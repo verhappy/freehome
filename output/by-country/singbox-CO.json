@@ -6,16 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇧🇩 BD 01 - hellok",
-        "🇧🇩 BD 02 - hellok"
+        "🇨🇴 CO 01 - hellok",
+        "🇨🇴 CO 02 - hellok",
+        "🇨🇴 CO 03 - hellok",
+        "🇨🇴 CO 04 - hellok"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇧🇩 BD 01 - hellok",
-        "🇧🇩 BD 02 - hellok"
+        "🇨🇴 CO 01 - hellok",
+        "🇨🇴 CO 02 - hellok",
+        "🇨🇴 CO 03 - hellok",
+        "🇨🇴 CO 04 - hellok"
       ],
       "url": "https://www.google.com/generate_204"
     },

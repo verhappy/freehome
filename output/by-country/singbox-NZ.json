@@ -6,14 +6,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇬🇷 GR 01 - hellok"
+        "🇳🇿 NZ 01 - hellok",
+        "🇳🇿 NZ 02 - hellok",
+        "🇳🇿 NZ 03 - hellok"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇬🇷 GR 01 - hellok"
+        "🇳🇿 NZ 01 - hellok",
+        "🇳🇿 NZ 02 - hellok",
+        "🇳🇿 NZ 03 - hellok"
       ],
       "url": "https://www.google.com/generate_204"
     },

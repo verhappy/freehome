@@ -7,7 +7,9 @@
       "outbounds": [
         "auto",
         "🇳🇴 NO 01 - hellok",
-        "🇳🇴 NO 02 - hellok"
+        "🇳🇴 NO 02 - hellok",
+        "🇳🇴 NO 03 - hellok",
+        "🇳🇴 NO 04 - hellok"
       ]
     },
     {
@@ -15,7 +17,9 @@
       "tag": "auto",
       "outbounds": [
         "🇳🇴 NO 01 - hellok",
-        "🇳🇴 NO 02 - hellok"
+        "🇳🇴 NO 02 - hellok",
+        "🇳🇴 NO 03 - hellok",
+        "🇳🇴 NO 04 - hellok"
       ],
       "url": "https://www.google.com/generate_204"
     },
