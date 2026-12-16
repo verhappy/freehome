@@ -25,7 +25,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇳🇵 NP 03 - hellok
   type: vmess
   server: 147.136.86.6
@@ -47,7 +47,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇳🇵 NP 05 - hellok
   type: vmess
   server: 147.136.86.6
@@ -80,7 +80,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇳🇵 NP 08 - hellok
   type: vmess
   server: 147.136.86.6
@@ -91,7 +91,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇳🇵 NP 09 - hellok
   type: vmess
   server: 147.136.86.6
@@ -102,7 +102,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇳🇵 NP 10 - hellok
   type: vmess
   server: 147.136.86.6
@@ -113,7 +113,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇳🇵 NP 11 - hellok
   type: vmess
   server: 147.136.86.6

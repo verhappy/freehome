@@ -6,37 +6,16 @@ log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - hellok
   type: vmess
-  server: 168.222.66.17
-  port: 1270
+  server: 168.222.66.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 168.222.66.17
+  servername: ''
 - name: 🇹🇷 土耳其 (Turkey) 02 - hellok
-  type: vmess
-  server: 168.222.66.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 168.222.66.17
-- name: 🇹🇷 土耳其 (Turkey) 03 - hellok
-  type: vmess
-  server: 155.103.70.195
-  port: 26779
-  uuid: 82648b5b-b01f-4bee-b9dd-260144fe6be4
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇹🇷 土耳其 (Turkey) 04 - hellok
   type: vmess
   server: 168.222.66.15
   port: 11371
@@ -47,7 +26,40 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇹🇷 土耳其 (Turkey) 03 - hellok
+  type: vmess
+  server: 168.222.66.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇷 土耳其 (Turkey) 04 - hellok
+  type: vmess
+  server: 168.222.66.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 168.222.66.17
 - name: 🇹🇷 土耳其 (Turkey) 05 - hellok
+  type: vmess
+  server: 168.222.66.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 168.222.66.17
+- name: 🇹🇷 土耳其 (Turkey) 06 - hellok
   type: vmess
   server: 168.222.66.15
   port: 11371
@@ -68,6 +80,7 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 03 - hellok
   - 🇹🇷 土耳其 (Turkey) 04 - hellok
   - 🇹🇷 土耳其 (Turkey) 05 - hellok
+  - 🇹🇷 土耳其 (Turkey) 06 - hellok
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -78,5 +91,6 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 03 - hellok
   - 🇹🇷 土耳其 (Turkey) 04 - hellok
   - 🇹🇷 土耳其 (Turkey) 05 - hellok
+  - 🇹🇷 土耳其 (Turkey) 06 - hellok
 rules:
 - MATCH,PROXIES
