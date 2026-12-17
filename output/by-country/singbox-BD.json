@@ -6,14 +6,30 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇧🇩 BD 01 - hellok"
+        "🇧🇩 BD 01 - hellok",
+        "🇧🇩 BD 02 - hellok",
+        "🇧🇩 BD 03 - hellok",
+        "🇧🇩 BD 04 - hellok",
+        "🇧🇩 BD 05 - hellok",
+        "🇧🇩 BD 06 - hellok",
+        "🇧🇩 BD 07 - hellok",
+        "🇧🇩 BD 08 - hellok",
+        "🇧🇩 BD 09 - hellok"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇧🇩 BD 01 - hellok"
+        "🇧🇩 BD 01 - hellok",
+        "🇧🇩 BD 02 - hellok",
+        "🇧🇩 BD 03 - hellok",
+        "🇧🇩 BD 04 - hellok",
+        "🇧🇩 BD 05 - hellok",
+        "🇧🇩 BD 06 - hellok",
+        "🇧🇩 BD 07 - hellok",
+        "🇧🇩 BD 08 - hellok",
+        "🇧🇩 BD 09 - hellok"
       ],
       "url": "https://www.google.com/generate_204"
     },
