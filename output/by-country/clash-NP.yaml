@@ -14,11 +14,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇳🇵 NP 02 - hellok
   type: vmess
-  server: 147.136.86.6
-  port: 11371
+  server: 147.136.86.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -28,8 +28,8 @@ proxies:
   servername: ''
 - name: 🇳🇵 NP 03 - hellok
   type: vmess
-  server: 147.136.86.6
-  port: 11371
+  server: 147.136.86.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -69,7 +69,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 147.136.86.8
 - name: 🇳🇵 NP 07 - hellok
   type: vmess
   server: 147.136.86.6
@@ -83,8 +83,8 @@ proxies:
   servername: ''
 - name: 🇳🇵 NP 08 - hellok
   type: vmess
-  server: 147.136.86.8
-  port: 1270
+  server: 147.136.86.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -92,6 +92,61 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇳🇵 NP 09 - hellok
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇳🇵 NP 10 - hellok
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇳🇵 NP 11 - hellok
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇳🇵 NP 12 - hellok
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇳🇵 NP 13 - hellok
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -105,6 +160,11 @@ proxy-groups:
   - 🇳🇵 NP 06 - hellok
   - 🇳🇵 NP 07 - hellok
   - 🇳🇵 NP 08 - hellok
+  - 🇳🇵 NP 09 - hellok
+  - 🇳🇵 NP 10 - hellok
+  - 🇳🇵 NP 11 - hellok
+  - 🇳🇵 NP 12 - hellok
+  - 🇳🇵 NP 13 - hellok
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -118,5 +178,10 @@ proxy-groups:
   - 🇳🇵 NP 06 - hellok
   - 🇳🇵 NP 07 - hellok
   - 🇳🇵 NP 08 - hellok
+  - 🇳🇵 NP 09 - hellok
+  - 🇳🇵 NP 10 - hellok
+  - 🇳🇵 NP 11 - hellok
+  - 🇳🇵 NP 12 - hellok
+  - 🇳🇵 NP 13 - hellok
 rules:
 - MATCH,PROXIES
