@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇨🇦 加拿大 (Canada) 01 - hellok
   type: vmess
-  server: 178.93.212.51
+  server: 178.93.212.114
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -16,79 +16,13 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇨🇦 加拿大 (Canada) 02 - hellok
-  type: vmess
-  server: 178.93.212.78
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 03 - hellok
-  type: vmess
-  server: 178.93.212.71
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 04 - hellok
-  type: vmess
-  server: 178.93.212.116
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 05 - hellok
   type: ss
-  server: 178.93.212.99
+  server: 178.93.212.144
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇦 加拿大 (Canada) 06 - hellok
-  type: vmess
-  server: 178.93.212.170
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 07 - hellok
-  type: vmess
-  server: 178.93.212.170
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 08 - hellok
-  type: vmess
-  server: 178.93.212.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 09 - hellok
+- name: 🇨🇦 加拿大 (Canada) 03 - hellok
   type: vmess
   server: 178.93.212.159
   port: 11371
@@ -98,21 +32,20 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 10 - hellok
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 04 - hellok
   type: vmess
-  server: 178.93.212.195
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
   cipher: auto
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 11 - hellok
+- name: 🇨🇦 加拿大 (Canada) 05 - hellok
   type: vmess
-  server: 178.93.212.161
+  server: 178.93.212.71
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -120,10 +53,20 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 12 - hellok
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 06 - hellok
   type: vmess
-  server: 178.93.212.51
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 07 - hellok
+  type: vmess
+  server: 178.93.212.114
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -131,8 +74,48 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 13 - hellok
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 08 - hellok
+  type: ss
+  server: 178.93.212.189
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇦 加拿大 (Canada) 09 - hellok
+  type: vmess
+  server: 178.93.212.114
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 178.93.212.114
+- name: 🇨🇦 加拿大 (Canada) 10 - hellok
+  type: vmess
+  server: 178.93.212.152
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 11 - hellok
+  type: vmess
+  server: 178.93.212.134
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 178.93.212.134
+- name: 🇨🇦 加拿大 (Canada) 12 - hellok
   type: vmess
   server: 178.93.212.96
   port: 11371
@@ -143,58 +126,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 14 - hellok
-  type: ss
-  server: 178.93.212.216
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 15 - hellok
-  type: vmess
-  server: 178.93.212.150
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 16 - hellok
-  type: vmess
-  server: 178.93.212.123
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 17 - hellok
-  type: vmess
-  server: 178.93.212.159
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 18 - hellok
-  type: vmess
-  server: 178.93.212.132
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 19 - hellok
+- name: 🇨🇦 加拿大 (Canada) 13 - hellok
   type: vmess
   server: 178.93.212.222
   port: 11371
@@ -205,9 +137,75 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇨🇦 加拿大 (Canada) 20 - hellok
+- name: 🇨🇦 加拿大 (Canada) 14 - hellok
   type: vmess
   server: 178.93.212.132
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 15 - hellok
+  type: vmess
+  server: 178.93.212.125
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 16 - hellok
+  type: vmess
+  server: 178.93.212.132
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 17 - hellok
+  type: vmess
+  server: 178.93.212.233
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 18 - hellok
+  type: vmess
+  server: 178.93.212.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 19 - hellok
+  type: vmess
+  server: 178.93.212.233
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 20 - hellok
+  type: vmess
+  server: 178.93.212.150
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -218,8 +216,8 @@ proxies:
   servername: ''
 - name: 🇨🇦 加拿大 (Canada) 21 - hellok
   type: vmess
-  server: 178.93.212.168
-  port: 11371
+  server: 178.93.212.224
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -229,18 +227,17 @@ proxies:
   servername: ''
 - name: 🇨🇦 加拿大 (Canada) 22 - hellok
   type: vmess
-  server: 178.93.212.134
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
   cipher: auto
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: ''
 - name: 🇨🇦 加拿大 (Canada) 23 - hellok
   type: vmess
-  server: 178.93.212.222
+  server: 178.93.212.51
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -251,7 +248,17 @@ proxies:
   servername: ''
 - name: 🇨🇦 加拿大 (Canada) 24 - hellok
   type: vmess
-  server: 178.93.212.107
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 25 - hellok
+  type: vmess
+  server: 178.93.212.188
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -260,20 +267,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 25 - hellok
-  type: vmess
-  server: 178.93.212.150
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇨🇦 加拿大 (Canada) 26 - hellok
   type: vmess
-  server: 178.93.212.80
+  server: 178.93.212.116
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -281,10 +277,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇨🇦 加拿大 (Canada) 27 - hellok
   type: vmess
-  server: 178.93.212.222
+  server: 178.93.212.195
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -295,67 +291,16 @@ proxies:
   servername: ''
 - name: 🇨🇦 加拿大 (Canada) 28 - hellok
   type: vmess
-  server: 178.93.212.195
-  port: 11371
+  server: 178.93.212.134
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇨🇦 加拿大 (Canada) 29 - hellok
-  type: vmess
-  server: 178.93.212.150
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 30 - hellok
-  type: ss
-  server: 51.79.85.185
-  port: 8118
-  cipher: aes-256-gcm
-  password: cdBIDV42DCwnfIN
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 31 - hellok
-  type: vmess
-  server: 178.93.212.233
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 32 - hellok
-  type: vmess
-  server: 178.93.212.161
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 33 - hellok
-  type: vmess
-  server: 178.93.212.114
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 34 - hellok
   type: vmess
   server: 178.93.212.71
   port: 1270
@@ -366,7 +311,65 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇨🇦 加拿大 (Canada) 30 - hellok
+  type: vmess
+  server: 178.93.212.231
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 31 - hellok
+  type: ss
+  server: 178.93.212.162
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇦 加拿大 (Canada) 32 - hellok
+  type: vmess
+  server: 178.93.212.116
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 33 - hellok
+  type: ss
+  server: 178.93.212.189
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇦 加拿大 (Canada) 34 - hellok
+  type: vmess
+  server: 178.93.212.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇨🇦 加拿大 (Canada) 35 - hellok
+  type: vmess
+  server: 178.93.212.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 36 - hellok
   type: vmess
   server: 178.93.212.98
   port: 1270
@@ -377,36 +380,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇨🇦 加拿大 (Canada) 36 - hellok
-  type: ss
-  server: 178.93.212.189
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇨🇦 加拿大 (Canada) 37 - hellok
-  type: vmess
-  server: 178.93.212.231
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 38 - hellok
-  type: vmess
-  server: 178.93.212.233
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 39 - hellok
   type: vmess
   server: 178.93.212.125
   port: 1270
@@ -417,9 +391,31 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇨🇦 加拿大 (Canada) 38 - hellok
+  type: vmess
+  server: 178.93.212.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 178.93.212.24
+- name: 🇨🇦 加拿大 (Canada) 39 - hellok
+  type: vmess
+  server: 178.93.212.98
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇨🇦 加拿大 (Canada) 40 - hellok
   type: vmess
-  server: 178.93.212.233
+  server: 178.93.212.116
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -430,29 +426,7 @@ proxies:
   servername: ''
 - name: 🇨🇦 加拿大 (Canada) 41 - hellok
   type: vmess
-  server: 178.93.212.159
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 42 - hellok
-  type: vmess
-  server: 178.93.212.188
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 43 - hellok
-  type: vmess
-  server: 178.93.212.159
+  server: 178.93.212.114
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -461,7 +435,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 44 - hellok
+- name: 🇨🇦 加拿大 (Canada) 42 - hellok
   type: vmess
   server: 178.93.212.51
   port: 11371
@@ -471,17 +445,43 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 45 - hellok
-  type: ss
-  server: 192.99.151.230
-  port: 8388
-  cipher: aes-256-gcm
-  password: itzvpn@321
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 43 - hellok
+  type: vmess
+  server: 178.93.212.116
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 44 - hellok
+  type: vmess
+  server: 178.93.212.231
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 45 - hellok
+  type: vmess
+  server: 178.93.212.116
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇨🇦 加拿大 (Canada) 46 - hellok
   type: vmess
-  server: 178.93.212.141
+  server: 178.93.212.231
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -491,6 +491,13 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇨🇦 加拿大 (Canada) 47 - hellok
+  type: ss
+  server: 51.222.12.127
+  port: 445
+  cipher: aes-256-gcm
+  password: zDNVedRFPQexG9v
+  udp: true
+- name: 🇨🇦 加拿大 (Canada) 48 - hellok
   type: vmess
   server: 178.93.212.80
   port: 1270
@@ -500,22 +507,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 48 - hellok
-  type: vmess
-  server: 178.93.212.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
   servername: ''
 - name: 🇨🇦 加拿大 (Canada) 49 - hellok
   type: vmess
-  server: 178.93.212.168
-  port: 11371
+  server: 178.93.212.107
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -536,7 +532,7 @@ proxies:
   servername: ''
 - name: 🇨🇦 加拿大 (Canada) 51 - hellok
   type: vmess
-  server: 178.93.212.161
+  server: 178.93.212.80
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -547,7 +543,7 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇨🇦 加拿大 (Canada) 52 - hellok
   type: vmess
-  server: 178.93.212.107
+  server: 178.93.212.143
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -558,19 +554,18 @@ proxies:
   servername: ''
 - name: 🇨🇦 加拿大 (Canada) 53 - hellok
   type: vmess
-  server: 178.93.212.188
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
   cipher: auto
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: 178.93.212.188
 - name: 🇨🇦 加拿大 (Canada) 54 - hellok
   type: vmess
-  server: 178.93.212.69
-  port: 11371
+  server: 178.93.212.170
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -580,19 +575,8 @@ proxies:
   servername: ''
 - name: 🇨🇦 加拿大 (Canada) 55 - hellok
   type: vmess
-  server: 178.93.212.143
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 56 - hellok
-  type: vmess
-  server: 178.93.212.80
-  port: 1270
+  server: 178.93.212.222
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -600,16 +584,31 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 57 - hellok
-  type: ss
-  server: 51.222.12.127
-  port: 445
-  cipher: aes-256-gcm
-  password: zDNVedRFPQexG9v
+- name: 🇨🇦 加拿大 (Canada) 56 - hellok
+  type: vmess
+  server: 178.93.212.132
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 57 - hellok
+  type: vmess
+  server: 178.93.212.123
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇨🇦 加拿大 (Canada) 58 - hellok
   type: vmess
-  server: 134.195.196.211
+  server: 23.162.200.198
   port: 18000
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
@@ -618,15 +617,19 @@ proxies:
   tls: false
   skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 59 - hellok
-  type: ss
-  server: 51.79.49.116
-  port: 8882
-  cipher: aes-256-gcm
-  password: kDWvXYZoTBcGkC4
+  type: vmess
+  server: 178.93.212.114
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇨🇦 加拿大 (Canada) 60 - hellok
   type: vmess
-  server: 178.93.212.71
+  server: 178.93.212.161
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -637,7 +640,7 @@ proxies:
   servername: ''
 - name: 🇨🇦 加拿大 (Canada) 61 - hellok
   type: vmess
-  server: 178.93.212.168
+  server: 178.93.212.222
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -648,7 +651,7 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇨🇦 加拿大 (Canada) 62 - hellok
   type: vmess
-  server: 178.93.212.114
+  server: 178.93.212.105
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -658,20 +661,16 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇨🇦 加拿大 (Canada) 63 - hellok
-  type: vmess
-  server: 178.93.212.170
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 51.79.85.185
+  port: 8118
+  cipher: aes-256-gcm
+  password: cdBIDV42DCwnfIN
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇨🇦 加拿大 (Canada) 64 - hellok
   type: vmess
-  server: 178.93.212.132
-  port: 11371
+  server: 178.93.212.116
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -681,7 +680,7 @@ proxies:
   servername: ''
 - name: 🇨🇦 加拿大 (Canada) 65 - hellok
   type: vmess
-  server: 178.93.212.233
+  server: 178.93.212.71
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -689,40 +688,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇨🇦 加拿大 (Canada) 66 - hellok
-  type: vmess
-  server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 67 - hellok
-  type: vmess
-  server: 178.93.212.141
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 68 - hellok
-  type: vmess
-  server: 178.93.212.231
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 69 - hellok
   type: vmess
   server: 178.93.212.152
   port: 1270
@@ -733,238 +700,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇨🇦 加拿大 (Canada) 70 - hellok
-  type: vmess
-  server: 178.93.212.143
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 71 - hellok
-  type: vmess
-  server: 178.93.212.195
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 72 - hellok
-  type: vmess
-  server: 178.93.212.170
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 73 - hellok
-  type: vmess
-  server: 178.93.212.188
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 74 - hellok
-  type: vmess
-  server: 178.93.212.143
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 75 - hellok
-  type: vmess
-  server: 178.93.212.222
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 76 - hellok
-  type: vmess
-  server: 178.93.212.195
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 178.93.212.195
-- name: 🇨🇦 加拿大 (Canada) 77 - hellok
-  type: vmess
-  server: 178.93.212.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 78 - hellok
-  type: vmess
-  server: 178.93.212.80
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 79 - hellok
-  type: vmess
-  server: 178.93.212.116
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 80 - hellok
-  type: vmess
-  server: 178.93.212.168
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 81 - hellok
-  type: vmess
-  server: 178.93.212.224
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 82 - hellok
-  type: vmess
-  server: 178.93.212.134
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 178.93.212.134
-- name: 🇨🇦 加拿大 (Canada) 83 - hellok
-  type: vmess
-  server: 178.93.212.80
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 84 - hellok
-  type: vmess
-  server: 178.93.212.116
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 85 - hellok
-  type: vmess
-  server: 178.93.212.168
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 86 - hellok
-  type: vmess
-  server: 178.93.212.134
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 87 - hellok
-  type: vmess
-  server: 178.93.212.132
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 88 - hellok
-  type: vmess
-  server: 178.93.212.132
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 89 - hellok
-  type: vmess
-  server: 178.93.212.222
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 90 - hellok
-  type: vmess
-  server: 178.93.212.78
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 91 - hellok
+- name: 🇨🇦 加拿大 (Canada) 67 - hellok
   type: vmess
   server: 23.162.200.198
   port: 18000
@@ -974,84 +710,7 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 92 - hellok
-  type: vmess
-  server: 178.93.212.150
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 93 - hellok
-  type: vmess
-  server: 178.93.212.80
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 94 - hellok
-  type: vmess
-  server: 178.93.212.150
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 95 - hellok
-  type: vmess
-  server: 178.93.212.114
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 96 - hellok
-  type: vmess
-  server: 178.93.212.125
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 97 - hellok
-  type: vmess
-  server: 178.93.212.96
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 98 - hellok
-  type: vmess
-  server: 178.93.212.51
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 99 - hellok
+- name: 🇨🇦 加拿大 (Canada) 68 - hellok
   type: vmess
   server: 178.93.212.107
   port: 1270
@@ -1062,7 +721,120 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇨🇦 加拿大 (Canada) 100 - hellok
+- name: 🇨🇦 加拿大 (Canada) 69 - hellok
+  type: vmess
+  server: 178.93.212.224
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 70 - hellok
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 71 - hellok
+  type: vmess
+  server: 178.93.212.222
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 72 - hellok
+  type: vmess
+  server: 178.93.212.231
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇨🇦 加拿大 (Canada) 73 - hellok
+  type: vmess
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 74 - hellok
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 75 - hellok
+  type: ss
+  server: 192.99.151.230
+  port: 8388
+  cipher: aes-256-gcm
+  password: itzvpn@321
+  udp: true
+- name: 🇨🇦 加拿大 (Canada) 76 - hellok
+  type: vmess
+  server: 178.93.212.170
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 77 - hellok
+  type: vmess
+  server: 178.93.212.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 78 - hellok
+  type: vmess
+  server: 178.93.212.195
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 79 - hellok
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 80 - hellok
   type: vmess
   server: 178.93.212.51
   port: 11371
@@ -1073,14 +845,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇨🇦 加拿大 (Canada) 101 - hellok
-  type: ss
-  server: 178.93.212.171
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 102 - hellok
+- name: 🇨🇦 加拿大 (Canada) 81 - hellok
   type: vmess
   server: 178.93.212.195
   port: 11371
@@ -1091,7 +856,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇨🇦 加拿大 (Canada) 103 - hellok
+- name: 🇨🇦 加拿大 (Canada) 82 - hellok
   type: vmess
   server: 178.93.212.150
   port: 11371
@@ -1102,9 +867,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇨🇦 加拿大 (Canada) 104 - hellok
+- name: 🇨🇦 加拿大 (Canada) 83 - hellok
   type: vmess
-  server: 178.93.212.168
+  server: 178.93.212.114
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1113,7 +878,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇨🇦 加拿大 (Canada) 105 - hellok
+- name: 🇨🇦 加拿大 (Canada) 84 - hellok
   type: vmess
   server: 178.93.212.80
   port: 1270
@@ -1124,7 +889,18 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇨🇦 加拿大 (Canada) 106 - hellok
+- name: 🇨🇦 加拿大 (Canada) 85 - hellok
+  type: vmess
+  server: 178.93.212.107
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 86 - hellok
   type: vmess
   server: 134.195.196.211
   port: 18000
@@ -1134,10 +910,224 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 87 - hellok
+  type: vmess
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 88 - hellok
+  type: vmess
+  server: 178.93.212.195
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 89 - hellok
+  type: vmess
+  server: 178.93.212.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 90 - hellok
+  type: vmess
+  server: 178.93.212.123
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 91 - hellok
+  type: vmess
+  server: 178.93.212.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 92 - hellok
+  type: vmess
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 93 - hellok
+  type: vmess
+  server: 178.93.212.141
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 94 - hellok
+  type: vmess
+  server: 178.93.212.116
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 95 - hellok
+  type: vmess
+  server: 178.93.212.161
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 96 - hellok
+  type: vmess
+  server: 178.93.212.231
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 97 - hellok
+  type: vmess
+  server: 178.93.212.224
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 98 - hellok
+  type: vmess
+  server: 178.93.212.161
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 99 - hellok
+  type: vmess
+  server: 178.93.212.168
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 100 - hellok
+  type: vmess
+  server: 178.93.212.143
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 101 - hellok
+  type: vmess
+  server: 178.93.212.96
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 102 - hellok
+  type: vmess
+  server: 178.93.212.231
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 103 - hellok
+  type: vmess
+  server: 178.93.212.114
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 104 - hellok
+  type: vmess
+  server: 178.93.212.161
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 105 - hellok
+  type: ss
+  server: 178.93.212.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇦 加拿大 (Canada) 106 - hellok
+  type: vmess
+  server: 178.93.212.233
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇨🇦 加拿大 (Canada) 107 - hellok
   type: vmess
-  server: 178.93.212.78
-  port: 11371
+  server: 178.93.212.170
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -1158,7 +1148,7 @@ proxies:
   servername: ''
 - name: 🇨🇦 加拿大 (Canada) 109 - hellok
   type: vmess
-  server: 178.93.212.51
+  server: 178.93.212.24
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1169,7 +1159,7 @@ proxies:
   servername: ''
 - name: 🇨🇦 加拿大 (Canada) 110 - hellok
   type: vmess
-  server: 178.93.212.114
+  server: 178.93.212.195
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1177,164 +1167,15 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇨🇦 加拿大 (Canada) 111 - hellok
-  type: vmess
-  server: 178.93.212.195
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 51.79.49.116
+  port: 8882
+  cipher: aes-256-gcm
+  password: kDWvXYZoTBcGkC4
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇨🇦 加拿大 (Canada) 112 - hellok
-  type: vmess
-  server: 178.93.212.78
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 113 - hellok
-  type: vmess
-  server: 178.93.212.134
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 114 - hellok
-  type: vmess
-  server: 178.93.212.71
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 115 - hellok
-  type: vmess
-  server: 178.93.212.195
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 178.93.212.195
-- name: 🇨🇦 加拿大 (Canada) 116 - hellok
-  type: vmess
-  server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 117 - hellok
-  type: vmess
-  server: 178.93.212.161
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 118 - hellok
-  type: ss
-  server: 178.93.212.189
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 119 - hellok
-  type: ss
-  server: 178.93.212.162
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 120 - hellok
-  type: vmess
-  server: 178.93.212.161
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 121 - hellok
-  type: vmess
-  server: 178.93.212.159
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 122 - hellok
-  type: vmess
-  server: 178.93.212.71
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 123 - hellok
-  type: vmess
-  server: 178.93.212.69
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 124 - hellok
-  type: vmess
-  server: 178.93.212.231
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 125 - hellok
-  type: vmess
-  server: 178.93.212.222
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 126 - hellok
   type: vmess
   server: 178.93.212.141
   port: 11371
@@ -1345,9 +1186,157 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇨🇦 加拿大 (Canada) 113 - hellok
+  type: vmess
+  server: 178.93.212.125
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 114 - hellok
+  type: vmess
+  server: 178.93.212.132
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 115 - hellok
+  type: vmess
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 116 - hellok
+  type: vmess
+  server: 178.93.212.224
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 117 - hellok
+  type: vmess
+  server: 178.93.212.98
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 118 - hellok
+  type: vmess
+  server: 178.93.212.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 119 - hellok
+  type: vmess
+  server: 178.93.212.170
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 120 - hellok
+  type: vmess
+  server: 178.93.212.98
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 121 - hellok
+  type: vmess
+  server: 178.93.212.168
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 122 - hellok
+  type: vmess
+  server: 178.93.212.161
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 123 - hellok
+  type: vmess
+  server: 178.93.212.125
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 124 - hellok
+  type: ss
+  server: 178.93.212.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇦 加拿大 (Canada) 125 - hellok
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 126 - hellok
+  type: vmess
+  server: 178.93.212.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇨🇦 加拿大 (Canada) 127 - hellok
   type: vmess
-  server: 178.93.212.143
+  server: 178.93.212.233
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1358,7 +1347,7 @@ proxies:
   servername: ''
 - name: 🇨🇦 加拿大 (Canada) 128 - hellok
   type: vmess
-  server: 178.93.212.233
+  server: 178.93.212.134
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1366,41 +1355,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: 178.93.212.134
 - name: 🇨🇦 加拿大 (Canada) 129 - hellok
-  type: vmess
-  server: 178.93.212.78
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 130 - hellok
-  type: vmess
-  server: 178.93.212.125
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 131 - hellok
-  type: vmess
-  server: 178.93.212.96
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 132 - hellok
   type: vmess
   server: 178.93.212.71
   port: 1270
@@ -1411,10 +1367,38 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇨🇦 加拿大 (Canada) 130 - hellok
+  type: ss
+  server: 51.222.12.127
+  port: 445
+  cipher: aes-256-gcm
+  password: zDNVedRFPQexG9v
+  udp: true
+- name: 🇨🇦 加拿大 (Canada) 131 - hellok
+  type: vmess
+  server: 178.93.212.222
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 132 - hellok
+  type: vmess
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 133 - hellok
   type: vmess
-  server: 178.93.212.98
-  port: 1270
+  server: 178.93.212.78
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -1424,6 +1408,17 @@ proxies:
   servername: ''
 - name: 🇨🇦 加拿大 (Canada) 134 - hellok
   type: vmess
+  server: 178.93.212.168
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 135 - hellok
+  type: vmess
   server: 134.195.196.211
   port: 18000
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
@@ -1432,9 +1427,20 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 135 - hellok
+- name: 🇨🇦 加拿大 (Canada) 136 - hellok
   type: vmess
-  server: 178.93.212.195
+  server: 178.93.212.80
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 137 - hellok
+  type: vmess
+  server: 178.93.212.78
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1443,32 +1449,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇨🇦 加拿大 (Canada) 136 - hellok
-  type: vmess
-  server: 178.93.212.116
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 137 - hellok
-  type: vmess
-  server: 178.93.212.188
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 178.93.212.188
 - name: 🇨🇦 加拿大 (Canada) 138 - hellok
   type: vmess
-  server: 178.93.212.69
-  port: 11371
+  server: 178.93.212.35
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -1478,8 +1462,8 @@ proxies:
   servername: ''
 - name: 🇨🇦 加拿大 (Canada) 139 - hellok
   type: vmess
-  server: 178.93.212.98
-  port: 1270
+  server: 178.93.212.96
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -1488,26 +1472,41 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇨🇦 加拿大 (Canada) 140 - hellok
-  type: ss
-  server: 178.93.212.144
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 178.93.212.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇨🇦 加拿大 (Canada) 141 - hellok
   type: vmess
-  server: 178.93.212.224
-  port: 1270
+  server: 178.93.212.51
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇨🇦 加拿大 (Canada) 142 - hellok
   type: vmess
-  server: 178.93.212.161
+  server: 178.93.212.132
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 143 - hellok
+  type: vmess
+  server: 178.93.212.125
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1515,8 +1514,19 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 143 - hellok
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 144 - hellok
+  type: vmess
+  server: 178.93.212.107
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 178.93.212.107
+- name: 🇨🇦 加拿大 (Canada) 145 - hellok
   type: vmess
   server: 178.93.212.24
   port: 11371
@@ -1527,31 +1537,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇨🇦 加拿大 (Canada) 144 - hellok
-  type: vmess
-  server: 178.93.212.123
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 145 - hellok
-  type: vmess
-  server: 178.93.212.159
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 - name: 🇨🇦 加拿大 (Canada) 146 - hellok
   type: vmess
-  server: 178.93.212.224
+  server: 178.93.212.134
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1561,8 +1549,15 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇨🇦 加拿大 (Canada) 147 - hellok
+  type: ss
+  server: 178.93.212.171
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇦 加拿大 (Canada) 148 - hellok
   type: vmess
-  server: 178.93.212.224
+  server: 178.93.212.71
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1571,9 +1566,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 148 - hellok
+- name: 🇨🇦 加拿大 (Canada) 149 - hellok
   type: vmess
-  server: 178.93.212.69
+  server: 178.93.212.168
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1581,8 +1576,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 149 - hellok
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 150 - hellok
   type: vmess
   server: 178.93.212.188
   port: 1270
@@ -1593,32 +1588,27 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇨🇦 加拿大 (Canada) 150 - hellok
-  type: vmess
-  server: 178.93.212.231
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 - name: 🇨🇦 加拿大 (Canada) 151 - hellok
-  type: vmess
-  server: 178.93.212.116
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 178.93.212.216
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇨🇦 加拿大 (Canada) 152 - hellok
   type: vmess
-  server: 178.93.212.114
-  port: 11371
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 153 - hellok
+  type: vmess
+  server: 178.93.212.107
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -1626,21 +1616,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 153 - hellok
-  type: vmess
-  server: 178.93.212.170
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇨🇦 加拿大 (Canada) 154 - hellok
   type: vmess
-  server: 178.93.212.98
-  port: 1270
+  server: 178.93.212.159
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -1649,6 +1628,16 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
 - name: 🇨🇦 加拿大 (Canada) 155 - hellok
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 156 - hellok
   type: vmess
   server: 178.93.212.80
   port: 1270
@@ -1659,18 +1648,18 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 156 - hellok
+- name: 🇨🇦 加拿大 (Canada) 157 - hellok
   type: vmess
-  server: 178.93.212.195
-  port: 11371
+  server: 178.93.212.134
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 157 - hellok
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 158 - hellok
   type: vmess
   server: 178.93.212.51
   port: 11371
@@ -1681,7 +1670,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇨🇦 加拿大 (Canada) 158 - hellok
+- name: 🇨🇦 加拿大 (Canada) 159 - hellok
   type: vmess
   server: 23.162.200.198
   port: 18000
@@ -1691,19 +1680,9 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 159 - hellok
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 160 - hellok
   type: vmess
-  server: 178.93.212.96
+  server: 178.93.212.141
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1714,7 +1693,7 @@ proxies:
   servername: ''
 - name: 🇨🇦 加拿大 (Canada) 161 - hellok
   type: vmess
-  server: 178.93.212.195
+  server: 178.93.212.96
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1722,301 +1701,16 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 178.93.212.96
 - name: 🇨🇦 加拿大 (Canada) 162 - hellok
-  type: vmess
-  server: 178.93.212.51
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 178.93.212.171
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 - name: 🇨🇦 加拿大 (Canada) 163 - hellok
   type: vmess
-  server: 178.93.212.134
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 178.93.212.134
-- name: 🇨🇦 加拿大 (Canada) 164 - hellok
-  type: vmess
-  server: 178.93.212.69
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 165 - hellok
-  type: vmess
-  server: 178.93.212.152
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 166 - hellok
-  type: vmess
-  server: 178.93.212.125
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 167 - hellok
-  type: vmess
-  server: 178.93.212.132
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 168 - hellok
-  type: vmess
-  server: 178.93.212.98
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 169 - hellok
-  type: vmess
-  server: 178.93.212.132
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 170 - hellok
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 171 - hellok
-  type: ss
-  server: 51.222.12.127
-  port: 445
-  cipher: aes-256-gcm
-  password: zDNVedRFPQexG9v
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 172 - hellok
-  type: vmess
-  server: 178.93.212.116
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 173 - hellok
-  type: vmess
-  server: 178.93.212.150
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 174 - hellok
-  type: vmess
-  server: 178.93.212.188
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 175 - hellok
-  type: vmess
-  server: 178.93.212.231
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 176 - hellok
-  type: vmess
-  server: 178.93.212.132
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 177 - hellok
-  type: vmess
-  server: 178.93.212.78
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 178 - hellok
-  type: vmess
-  server: 178.93.212.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 179 - hellok
-  type: vmess
-  server: 178.93.212.170
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 180 - hellok
-  type: vmess
-  server: 178.93.212.123
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 181 - hellok
-  type: vmess
-  server: 178.93.212.105
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 182 - hellok
-  type: vmess
-  server: 178.93.212.224
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 183 - hellok
-  type: vmess
-  server: 178.93.212.170
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 184 - hellok
-  type: vmess
-  server: 178.93.212.114
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 185 - hellok
-  type: vmess
-  server: 178.93.212.222
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 186 - hellok
-  type: vmess
-  server: 178.93.212.71
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 187 - hellok
-  type: vmess
-  server: 178.93.212.123
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 188 - hellok
-  type: vmess
-  server: 178.93.212.224
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 189 - hellok
-  type: vmess
   server: 23.162.200.198
   port: 18000
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
@@ -2025,225 +1719,6 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 190 - hellok
-  type: vmess
-  server: 178.93.212.134
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 191 - hellok
-  type: vmess
-  server: 178.93.212.134
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 192 - hellok
-  type: vmess
-  server: 178.93.212.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 193 - hellok
-  type: vmess
-  server: 178.93.212.168
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 194 - hellok
-  type: vmess
-  server: 178.93.212.231
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 195 - hellok
-  type: vmess
-  server: 178.93.212.159
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 196 - hellok
-  type: vmess
-  server: 178.93.212.195
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 197 - hellok
-  type: vmess
-  server: 178.93.212.116
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 198 - hellok
-  type: vmess
-  server: 178.93.212.161
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇨🇦 加拿大 (Canada) 199 - hellok
-  type: vmess
-  server: 178.93.212.71
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 200 - hellok
-  type: vmess
-  server: 178.93.212.125
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 201 - hellok
-  type: vmess
-  server: 178.93.212.222
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 202 - hellok
-  type: vmess
-  server: 178.93.212.170
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 203 - hellok
-  type: vmess
-  server: 178.93.212.80
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 204 - hellok
-  type: vmess
-  server: 178.93.212.51
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 205 - hellok
-  type: vmess
-  server: 178.93.212.168
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 206 - hellok
-  type: vmess
-  server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 207 - hellok
-  type: vmess
-  server: 178.93.212.98
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 208 - hellok
-  type: vmess
-  server: 178.93.212.233
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 209 - hellok
-  type: vmess
-  server: 178.93.212.231
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -2412,52 +1887,6 @@ proxy-groups:
   - 🇨🇦 加拿大 (Canada) 161 - hellok
   - 🇨🇦 加拿大 (Canada) 162 - hellok
   - 🇨🇦 加拿大 (Canada) 163 - hellok
-  - 🇨🇦 加拿大 (Canada) 164 - hellok
-  - 🇨🇦 加拿大 (Canada) 165 - hellok
-  - 🇨🇦 加拿大 (Canada) 166 - hellok
-  - 🇨🇦 加拿大 (Canada) 167 - hellok
-  - 🇨🇦 加拿大 (Canada) 168 - hellok
-  - 🇨🇦 加拿大 (Canada) 169 - hellok
-  - 🇨🇦 加拿大 (Canada) 170 - hellok
-  - 🇨🇦 加拿大 (Canada) 171 - hellok
-  - 🇨🇦 加拿大 (Canada) 172 - hellok
-  - 🇨🇦 加拿大 (Canada) 173 - hellok
-  - 🇨🇦 加拿大 (Canada) 174 - hellok
-  - 🇨🇦 加拿大 (Canada) 175 - hellok
-  - 🇨🇦 加拿大 (Canada) 176 - hellok
-  - 🇨🇦 加拿大 (Canada) 177 - hellok
-  - 🇨🇦 加拿大 (Canada) 178 - hellok
-  - 🇨🇦 加拿大 (Canada) 179 - hellok
-  - 🇨🇦 加拿大 (Canada) 180 - hellok
-  - 🇨🇦 加拿大 (Canada) 181 - hellok
-  - 🇨🇦 加拿大 (Canada) 182 - hellok
-  - 🇨🇦 加拿大 (Canada) 183 - hellok
-  - 🇨🇦 加拿大 (Canada) 184 - hellok
-  - 🇨🇦 加拿大 (Canada) 185 - hellok
-  - 🇨🇦 加拿大 (Canada) 186 - hellok
-  - 🇨🇦 加拿大 (Canada) 187 - hellok
-  - 🇨🇦 加拿大 (Canada) 188 - hellok
-  - 🇨🇦 加拿大 (Canada) 189 - hellok
-  - 🇨🇦 加拿大 (Canada) 190 - hellok
-  - 🇨🇦 加拿大 (Canada) 191 - hellok
-  - 🇨🇦 加拿大 (Canada) 192 - hellok
-  - 🇨🇦 加拿大 (Canada) 193 - hellok
-  - 🇨🇦 加拿大 (Canada) 194 - hellok
-  - 🇨🇦 加拿大 (Canada) 195 - hellok
-  - 🇨🇦 加拿大 (Canada) 196 - hellok
-  - 🇨🇦 加拿大 (Canada) 197 - hellok
-  - 🇨🇦 加拿大 (Canada) 198 - hellok
-  - 🇨🇦 加拿大 (Canada) 199 - hellok
-  - 🇨🇦 加拿大 (Canada) 200 - hellok
-  - 🇨🇦 加拿大 (Canada) 201 - hellok
-  - 🇨🇦 加拿大 (Canada) 202 - hellok
-  - 🇨🇦 加拿大 (Canada) 203 - hellok
-  - 🇨🇦 加拿大 (Canada) 204 - hellok
-  - 🇨🇦 加拿大 (Canada) 205 - hellok
-  - 🇨🇦 加拿大 (Canada) 206 - hellok
-  - 🇨🇦 加拿大 (Canada) 207 - hellok
-  - 🇨🇦 加拿大 (Canada) 208 - hellok
-  - 🇨🇦 加拿大 (Canada) 209 - hellok
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -2626,51 +2055,5 @@ proxy-groups:
   - 🇨🇦 加拿大 (Canada) 161 - hellok
   - 🇨🇦 加拿大 (Canada) 162 - hellok
   - 🇨🇦 加拿大 (Canada) 163 - hellok
-  - 🇨🇦 加拿大 (Canada) 164 - hellok
-  - 🇨🇦 加拿大 (Canada) 165 - hellok
-  - 🇨🇦 加拿大 (Canada) 166 - hellok
-  - 🇨🇦 加拿大 (Canada) 167 - hellok
-  - 🇨🇦 加拿大 (Canada) 168 - hellok
-  - 🇨🇦 加拿大 (Canada) 169 - hellok
-  - 🇨🇦 加拿大 (Canada) 170 - hellok
-  - 🇨🇦 加拿大 (Canada) 171 - hellok
-  - 🇨🇦 加拿大 (Canada) 172 - hellok
-  - 🇨🇦 加拿大 (Canada) 173 - hellok
-  - 🇨🇦 加拿大 (Canada) 174 - hellok
-  - 🇨🇦 加拿大 (Canada) 175 - hellok
-  - 🇨🇦 加拿大 (Canada) 176 - hellok
-  - 🇨🇦 加拿大 (Canada) 177 - hellok
-  - 🇨🇦 加拿大 (Canada) 178 - hellok
-  - 🇨🇦 加拿大 (Canada) 179 - hellok
-  - 🇨🇦 加拿大 (Canada) 180 - hellok
-  - 🇨🇦 加拿大 (Canada) 181 - hellok
-  - 🇨🇦 加拿大 (Canada) 182 - hellok
-  - 🇨🇦 加拿大 (Canada) 183 - hellok
-  - 🇨🇦 加拿大 (Canada) 184 - hellok
-  - 🇨🇦 加拿大 (Canada) 185 - hellok
-  - 🇨🇦 加拿大 (Canada) 186 - hellok
-  - 🇨🇦 加拿大 (Canada) 187 - hellok
-  - 🇨🇦 加拿大 (Canada) 188 - hellok
-  - 🇨🇦 加拿大 (Canada) 189 - hellok
-  - 🇨🇦 加拿大 (Canada) 190 - hellok
-  - 🇨🇦 加拿大 (Canada) 191 - hellok
-  - 🇨🇦 加拿大 (Canada) 192 - hellok
-  - 🇨🇦 加拿大 (Canada) 193 - hellok
-  - 🇨🇦 加拿大 (Canada) 194 - hellok
-  - 🇨🇦 加拿大 (Canada) 195 - hellok
-  - 🇨🇦 加拿大 (Canada) 196 - hellok
-  - 🇨🇦 加拿大 (Canada) 197 - hellok
-  - 🇨🇦 加拿大 (Canada) 198 - hellok
-  - 🇨🇦 加拿大 (Canada) 199 - hellok
-  - 🇨🇦 加拿大 (Canada) 200 - hellok
-  - 🇨🇦 加拿大 (Canada) 201 - hellok
-  - 🇨🇦 加拿大 (Canada) 202 - hellok
-  - 🇨🇦 加拿大 (Canada) 203 - hellok
-  - 🇨🇦 加拿大 (Canada) 204 - hellok
-  - 🇨🇦 加拿大 (Canada) 205 - hellok
-  - 🇨🇦 加拿大 (Canada) 206 - hellok
-  - 🇨🇦 加拿大 (Canada) 207 - hellok
-  - 🇨🇦 加拿大 (Canada) 208 - hellok
-  - 🇨🇦 加拿大 (Canada) 209 - hellok
 rules:
 - MATCH,PROXIES

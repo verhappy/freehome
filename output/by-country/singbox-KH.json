@@ -6,14 +6,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇰🇭 KH 01 - hellok"
+        "🇰🇭 KH 01 - hellok",
+        "🇰🇭 KH 02 - hellok"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇰🇭 KH 01 - hellok"
+        "🇰🇭 KH 01 - hellok",
+        "🇰🇭 KH 02 - hellok"
       ],
       "url": "https://www.google.com/generate_204"
     },
