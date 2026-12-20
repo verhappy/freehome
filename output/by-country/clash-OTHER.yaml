@@ -6,45 +6,28 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - hellok
   type: vless
-  server: 104.16.230.132
-  port: 443
-  uuid: e4e408d6-0040-4a8f-81a7-ac4297c73a78
+  server: 172.67.68.157
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: rangers-lawyer-intend-journalist.trycloudflare.com
   network: ws
   ws-opts:
-    path: /49d3ae2f3ff2755edf3df545
+    path: /
     headers:
-      Host: rangers-lawyer-intend-journalist.trycloudflare.com
-- name: 🌐 其他地区 (Other) 02 - hellok
-  type: vless
-  server: 104.21.84.217
-  port: 443
-  uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ws.holograms.media
-  network: ws
-  ws-opts:
-    path: /ws#TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
-    headers:
-      Host: ws.holograms.media
+      Host: free.nadun.store
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🌐 其他地区 (Other) 01 - hellok
-  - 🌐 其他地区 (Other) 02 - hellok
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🌐 其他地区 (Other) 01 - hellok
-  - 🌐 其他地区 (Other) 02 - hellok
 rules:
 - MATCH,PROXIES
