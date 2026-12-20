@@ -5,13 +5,31 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇬 BG 01 - hellok
+  type: vless
+  server: 78.232.2.237
+  port: 443
+  uuid: 7b7eb5c3-dc0c-4016-ac34-1aabea0cbe30
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: e2wvh8.qevdul.ir
+- name: 🇧🇬 BG 02 - hellok
   type: ss
   server: 82.22.99.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇧🇬 BG 02 - hellok
+- name: 🇧🇬 BG 03 - hellok
+  type: vless
+  server: 78.232.6.168
+  port: 443
+  uuid: 7b7eb5c3-dc0c-4016-ac34-1aabea0cbe30
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: e2wvh8.qevdul.ir
+- name: 🇧🇬 BG 04 - hellok
   type: vmess
   server: 82.22.99.15
   port: 11371
@@ -22,27 +40,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 82.22.99.15
-- name: 🇧🇬 BG 03 - hellok
-  type: vless
-  server: p1real5.greewebservices.ir
-  port: 1270
-  uuid: 47cac3ca-595a-4175-b77c-494e7b65fb37
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8
-  servername: play.googleapis.com
-  client-fingerprint: chrome
-- name: 🇧🇬 BG 04 - hellok
-  type: vless
-  server: 78.232.6.168
-  port: 443
-  uuid: 7b7eb5c3-dc0c-4016-ac34-1aabea0cbe30
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: e2wvh8.qevdul.ir
 proxy-groups:
 - name: PROXIES
   type: select
