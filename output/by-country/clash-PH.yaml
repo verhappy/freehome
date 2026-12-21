@@ -6,8 +6,8 @@ log-level: info
 proxies:
 - name: 🇵🇭 PH 01 - hellok
   type: vmess
-  server: 217.119.143.10
-  port: 1270
+  server: 217.119.143.8
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -25,33 +25,33 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇵🇭 PH 03 - hellok
   type: vmess
-  server: 217.119.143.8
-  port: 11371
+  server: 217.119.143.10
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇵🇭 PH 04 - hellok
   type: vmess
-  server: 217.119.143.8
-  port: 11371
+  server: 217.119.143.10
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇵🇭 PH 05 - hellok
   type: vmess
-  server: 217.119.143.8
-  port: 11371
+  server: 217.119.143.10
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -61,8 +61,8 @@ proxies:
   servername: ''
 - name: 🇵🇭 PH 06 - hellok
   type: vmess
-  server: 217.119.143.10
-  port: 1270
+  server: 217.119.143.8
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -72,8 +72,8 @@ proxies:
   servername: ''
 - name: 🇵🇭 PH 07 - hellok
   type: vmess
-  server: 217.119.143.10
-  port: 1270
+  server: 217.119.143.8
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -83,8 +83,8 @@ proxies:
   servername: ''
 - name: 🇵🇭 PH 08 - hellok
   type: vmess
-  server: 217.119.143.10
-  port: 1270
+  server: 217.119.143.8
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -102,7 +102,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇵🇭 PH 10 - hellok
   type: vmess
   server: 217.119.143.8
@@ -114,6 +114,50 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇵🇭 PH 11 - hellok
+  type: vmess
+  server: 217.119.143.10
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇵🇭 PH 12 - hellok
+  type: vmess
+  server: 217.119.143.8
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇵🇭 PH 13 - hellok
+  type: vmess
+  server: 217.119.143.10
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇵🇭 PH 14 - hellok
+  type: vmess
+  server: 217.119.143.8
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
@@ -129,6 +173,10 @@ proxy-groups:
   - 🇵🇭 PH 08 - hellok
   - 🇵🇭 PH 09 - hellok
   - 🇵🇭 PH 10 - hellok
+  - 🇵🇭 PH 11 - hellok
+  - 🇵🇭 PH 12 - hellok
+  - 🇵🇭 PH 13 - hellok
+  - 🇵🇭 PH 14 - hellok
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -144,5 +192,9 @@ proxy-groups:
   - 🇵🇭 PH 08 - hellok
   - 🇵🇭 PH 09 - hellok
   - 🇵🇭 PH 10 - hellok
+  - 🇵🇭 PH 11 - hellok
+  - 🇵🇭 PH 12 - hellok
+  - 🇵🇭 PH 13 - hellok
+  - 🇵🇭 PH 14 - hellok
 rules:
 - MATCH,PROXIES
