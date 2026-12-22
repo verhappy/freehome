@@ -6,8 +6,8 @@ log-level: info
 proxies:
 - name: 🇸🇰 SK 01 - hellok
   type: vmess
-  server: 178.83.150.8
-  port: 1270
+  server: 178.83.150.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -17,8 +17,8 @@ proxies:
   servername: ''
 - name: 🇸🇰 SK 02 - hellok
   type: vmess
-  server: 217.79.119.67
-  port: 1270
+  server: 178.83.150.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -27,39 +27,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇸🇰 SK 03 - hellok
-  type: vmess
-  server: 178.83.150.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇰 SK 04 - hellok
-  type: vmess
-  server: 178.83.150.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇰 SK 05 - hellok
-  type: vmess
-  server: 178.83.150.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇰 SK 06 - hellok
   type: vmess
   server: 178.83.150.8
   port: 1270
@@ -78,9 +45,6 @@ proxy-groups:
   - 🇸🇰 SK 01 - hellok
   - 🇸🇰 SK 02 - hellok
   - 🇸🇰 SK 03 - hellok
-  - 🇸🇰 SK 04 - hellok
-  - 🇸🇰 SK 05 - hellok
-  - 🇸🇰 SK 06 - hellok
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -89,8 +53,5 @@ proxy-groups:
   - 🇸🇰 SK 01 - hellok
   - 🇸🇰 SK 02 - hellok
   - 🇸🇰 SK 03 - hellok
-  - 🇸🇰 SK 04 - hellok
-  - 🇸🇰 SK 05 - hellok
-  - 🇸🇰 SK 06 - hellok
 rules:
 - MATCH,PROXIES

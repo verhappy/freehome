@@ -6,24 +6,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇱🇺 LU 01 - hellok",
-        "🇱🇺 LU 02 - hellok",
-        "🇱🇺 LU 03 - hellok",
-        "🇱🇺 LU 04 - hellok",
-        "🇱🇺 LU 05 - hellok",
-        "🇱🇺 LU 06 - hellok"
+        "🇱🇺 LU 01 - hellok"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇱🇺 LU 01 - hellok",
-        "🇱🇺 LU 02 - hellok",
-        "🇱🇺 LU 03 - hellok",
-        "🇱🇺 LU 04 - hellok",
-        "🇱🇺 LU 05 - hellok",
-        "🇱🇺 LU 06 - hellok"
+        "🇱🇺 LU 01 - hellok"
       ],
       "url": "https://www.google.com/generate_204"
     },
