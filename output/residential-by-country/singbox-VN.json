@@ -6,16 +6,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇭🇺 HU 01 - hellok",
-        "🇭🇺 HU 02 - hellok"
+        "🇻🇳 VN 01 (家宽) - hellok"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇭🇺 HU 01 - hellok",
-        "🇭🇺 HU 02 - hellok"
+        "🇻🇳 VN 01 (家宽) - hellok"
       ],
       "url": "https://www.google.com/generate_204"
     },
