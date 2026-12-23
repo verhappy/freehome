@@ -5,6 +5,48 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - hellok
+  type: vless
+  server: 104.18.41.190
+  port: 443
+  uuid: 16e80f38-e97e-4b14-ba89-77d87a3e637f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ex3r.qzz.io
+  network: ws
+  ws-opts:
+    path: /sg-orcl
+    headers:
+      Host: ex3r.qzz.io
+- name: 🌐 其他地区 (Other) 02 - hellok
+  type: vless
+  server: 172.64.146.66
+  port: 443
+  uuid: 16e80f38-e97e-4b14-ba89-77d87a3e637f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ex3r.qzz.io
+  network: ws
+  ws-opts:
+    path: /sg-orcl
+    headers:
+      Host: ex3r.qzz.io
+- name: 🌐 其他地区 (Other) 03 - hellok
+  type: vless
+  server: 188.114.99.137
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🌐 其他地区 (Other) 04 - hellok
   type: vmess
   server: 104.18.37.116
   port: 8443
@@ -20,7 +62,35 @@ proxies:
     path: /lMnsZUN4/
     headers:
       Host: v2ray1.dozapp.xyz
-- name: 🌐 其他地区 (Other) 02 - hellok
+- name: 🌐 其他地区 (Other) 05 - hellok
+  type: vless
+  server: 104.21.33.59
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🌐 其他地区 (Other) 06 - hellok
+  type: vless
+  server: 188.114.99.0
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🌐 其他地区 (Other) 07 - hellok
   type: vless
   server: 104.21.84.217
   port: 443
@@ -34,6 +104,22 @@ proxies:
     path: /ws#TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
     headers:
       Host: ws.holograms.media
+- name: 🌐 其他地区 (Other) 08 - hellok
+  type: vmess
+  server: 172.67.156.116
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: vmess.lbw666.dpdns.org
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
 proxy-groups:
 - name: PROXIES
   type: select
@@ -41,6 +127,12 @@ proxy-groups:
   - AUTO
   - 🌐 其他地区 (Other) 01 - hellok
   - 🌐 其他地区 (Other) 02 - hellok
+  - 🌐 其他地区 (Other) 03 - hellok
+  - 🌐 其他地区 (Other) 04 - hellok
+  - 🌐 其他地区 (Other) 05 - hellok
+  - 🌐 其他地区 (Other) 06 - hellok
+  - 🌐 其他地区 (Other) 07 - hellok
+  - 🌐 其他地区 (Other) 08 - hellok
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -48,5 +140,11 @@ proxy-groups:
   proxies:
   - 🌐 其他地区 (Other) 01 - hellok
   - 🌐 其他地区 (Other) 02 - hellok
+  - 🌐 其他地区 (Other) 03 - hellok
+  - 🌐 其他地区 (Other) 04 - hellok
+  - 🌐 其他地区 (Other) 05 - hellok
+  - 🌐 其他地区 (Other) 06 - hellok
+  - 🌐 其他地区 (Other) 07 - hellok
+  - 🌐 其他地区 (Other) 08 - hellok
 rules:
 - MATCH,PROXIES
