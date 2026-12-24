@@ -43,22 +43,22 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇮🇩 ID 05 - hellok
   type: vmess
-  server: 87.229.48.6
-  port: 11371
+  server: 87.229.48.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: None
 - name: 🇮🇩 ID 06 - hellok
   type: vmess
-  server: 87.229.48.8
-  port: 1270
+  server: 87.229.48.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -76,7 +76,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇮🇩 ID 08 - hellok
   type: vmess
   server: 87.229.48.6
@@ -87,11 +87,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇮🇩 ID 09 - hellok
   type: vmess
-  server: 87.229.48.8
-  port: 1270
+  server: 87.229.48.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto

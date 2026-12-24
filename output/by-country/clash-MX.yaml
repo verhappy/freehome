@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇲🇽 MX 01 - hellok
   type: vmess
-  server: 151.242.20.24
+  server: 151.242.20.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.242.20.24
+  servername: ''
 - name: 🇲🇽 MX 02 - hellok
   type: vmess
   server: 151.242.20.24
@@ -28,6 +28,17 @@ proxies:
   servername: ''
 - name: 🇲🇽 MX 03 - hellok
   type: vmess
+  server: 151.242.20.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.242.20.33
+- name: 🇲🇽 MX 04 - hellok
+  type: vmess
   server: 151.242.20.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -36,14 +47,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇲🇽 MX 04 - hellok
-  type: ss
-  server: 151.242.20.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
+  servername: 151.242.20.15
 - name: 🇲🇽 MX 05 - hellok
   type: vmess
   server: 151.242.20.6
@@ -57,7 +61,7 @@ proxies:
   servername: ''
 - name: 🇲🇽 MX 06 - hellok
   type: vmess
-  server: 151.242.20.6
+  server: 151.242.20.24
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -65,10 +69,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: 151.242.20.24
 - name: 🇲🇽 MX 07 - hellok
   type: vmess
-  server: 151.242.20.15
+  server: 151.242.20.33
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -79,8 +83,8 @@ proxies:
   servername: ''
 - name: 🇲🇽 MX 08 - hellok
   type: vmess
-  server: 151.242.20.17
-  port: 1270
+  server: 151.242.20.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -100,38 +104,24 @@ proxies:
   skip-cert-verify: true
   servername: 151.242.20.8
 - name: 🇲🇽 MX 10 - hellok
-  type: ss
-  server: 151.242.20.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇲🇽 MX 11 - hellok
-  type: ss
-  server: 151.242.20.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇲🇽 MX 12 - hellok
-  type: ss
-  server: 151.242.20.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇲🇽 MX 13 - hellok
   type: vmess
-  server: 151.242.20.33
-  port: 11371
+  server: 151.242.20.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.242.20.33
-- name: 🇲🇽 MX 14 - hellok
+  servername: None
+- name: 🇲🇽 MX 11 - hellok
+  type: ss
+  server: 151.242.20.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇽 MX 12 - hellok
   type: vmess
   server: 151.242.20.8
   port: 1270
@@ -142,18 +132,14 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.242.20.8
-- name: 🇲🇽 MX 15 - hellok
-  type: vmess
-  server: 151.242.20.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇲🇽 MX 13 - hellok
+  type: ss
+  server: 151.242.20.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇲🇽 MX 16 - hellok
+- name: 🇲🇽 MX 14 - hellok
   type: vmess
   server: 151.242.20.24
   port: 11371
@@ -164,9 +150,23 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
+- name: 🇲🇽 MX 15 - hellok
+  type: ss
+  server: 151.242.20.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇽 MX 16 - hellok
+  type: ss
+  server: 151.242.20.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇲🇽 MX 17 - hellok
   type: vmess
-  server: 151.242.20.6
+  server: 151.242.20.24
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -176,13 +176,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇲🇽 MX 18 - hellok
-  type: ss
-  server: 151.242.20.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇲🇽 MX 19 - hellok
   type: vmess
   server: 151.242.20.15
   port: 11371
@@ -192,7 +185,25 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.242.20.15
+  servername: None
+- name: 🇲🇽 MX 19 - hellok
+  type: ss
+  server: 151.242.20.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇽 MX 20 - hellok
+  type: vmess
+  server: 151.242.20.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
@@ -217,6 +228,7 @@ proxy-groups:
   - 🇲🇽 MX 17 - hellok
   - 🇲🇽 MX 18 - hellok
   - 🇲🇽 MX 19 - hellok
+  - 🇲🇽 MX 20 - hellok
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -241,5 +253,6 @@ proxy-groups:
   - 🇲🇽 MX 17 - hellok
   - 🇲🇽 MX 18 - hellok
   - 🇲🇽 MX 19 - hellok
+  - 🇲🇽 MX 20 - hellok
 rules:
 - MATCH,PROXIES

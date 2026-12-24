@@ -6,8 +6,8 @@ log-level: info
 proxies:
 - name: 🇹🇭 TH 01 - hellok
   type: vmess
-  server: 82.110.49.17
-  port: 1270
+  server: 82.110.49.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -16,18 +16,20 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇹🇭 TH 02 - hellok
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
+  type: vmess
+  server: 8.213.195.38
+  port: 31674
+  uuid: 59cb4547-90df-4a42-80a9-f610d15b0323
+  alterId: 0
+  cipher: auto
   udp: true
   tls: false
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /ggf
+    path: /111
     headers:
-      Host: dz1wsoabehhmc.cloudfront.net
+      Host: None
 - name: 🇹🇭 TH 03 - hellok
   type: vmess
   server: 82.110.49.17
@@ -38,20 +40,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇹🇭 TH 04 - hellok
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: 32fd1872-8ab2-44b8-ea16-183924347c12
+  type: vmess
+  server: 82.110.49.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /hag
-    headers:
-      Host: dqui7e5fwurxg.cloudfront.net
+  servername: ''
 - name: 🇹🇭 TH 05 - hellok
   type: vmess
   server: 82.110.49.17
@@ -62,7 +62,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: 82.110.49.17
 - name: 🇹🇭 TH 06 - hellok
   type: vmess
   server: 82.110.49.15
@@ -84,7 +84,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇹🇭 TH 08 - hellok
   type: vmess
   server: 82.110.49.15
@@ -98,17 +98,6 @@ proxies:
   servername: ''
 - name: 🇹🇭 TH 09 - hellok
   type: vmess
-  server: 82.110.49.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇭 TH 10 - hellok
-  type: vmess
   server: 82.110.49.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -118,39 +107,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇭 TH 11 - hellok
-  type: vmess
-  server: 82.110.49.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇭 TH 12 - hellok
-  type: vmess
-  server: 82.110.49.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇹🇭 TH 13 - hellok
-  type: vmess
-  server: 82.110.49.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.110.49.17
 proxy-groups:
 - name: PROXIES
   type: select
@@ -165,10 +121,6 @@ proxy-groups:
   - 🇹🇭 TH 07 - hellok
   - 🇹🇭 TH 08 - hellok
   - 🇹🇭 TH 09 - hellok
-  - 🇹🇭 TH 10 - hellok
-  - 🇹🇭 TH 11 - hellok
-  - 🇹🇭 TH 12 - hellok
-  - 🇹🇭 TH 13 - hellok
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -183,9 +135,5 @@ proxy-groups:
   - 🇹🇭 TH 07 - hellok
   - 🇹🇭 TH 08 - hellok
   - 🇹🇭 TH 09 - hellok
-  - 🇹🇭 TH 10 - hellok
-  - 🇹🇭 TH 11 - hellok
-  - 🇹🇭 TH 12 - hellok
-  - 🇹🇭 TH 13 - hellok
 rules:
 - MATCH,PROXIES
