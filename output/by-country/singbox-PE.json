@@ -6,14 +6,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇵🇪 PE 01 - hellok"
+        "🇵🇪 PE 01 - hellok",
+        "🇵🇪 PE 02 - hellok",
+        "🇵🇪 PE 03 - hellok"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇵🇪 PE 01 - hellok"
+        "🇵🇪 PE 01 - hellok",
+        "🇵🇪 PE 02 - hellok",
+        "🇵🇪 PE 03 - hellok"
       ],
       "url": "https://www.google.com/generate_204"
     },
