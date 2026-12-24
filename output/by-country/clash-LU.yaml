@@ -21,19 +21,36 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇱🇺 LU 03 - hellok
-  type: vmess
-  server: 158.173.198.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 172.64.152.138
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xx.jimobenpao.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
 - name: 🇱🇺 LU 04 - hellok
+  type: vless
+  server: 104.17.139.125
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xx.jimobenpao.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: 🇱🇺 LU 05 - hellok
   type: vmess
   server: 158.173.198.17
   port: 1270
@@ -43,7 +60,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -53,6 +70,7 @@ proxy-groups:
   - 🇱🇺 LU 02 - hellok
   - 🇱🇺 LU 03 - hellok
   - 🇱🇺 LU 04 - hellok
+  - 🇱🇺 LU 05 - hellok
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -62,5 +80,6 @@ proxy-groups:
   - 🇱🇺 LU 02 - hellok
   - 🇱🇺 LU 03 - hellok
   - 🇱🇺 LU 04 - hellok
+  - 🇱🇺 LU 05 - hellok
 rules:
 - MATCH,PROXIES
