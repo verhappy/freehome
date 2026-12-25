@@ -16,7 +16,7 @@ proxies:
   server: 65.109.214.14
   port: 3036
   cipher: chacha20-ietf-poly1305
-  password: oEIwqvy6WfbQ6Yze4IOb_16U-obRWY6w
+  password: vUNL2dTsuF-cox1pFoklHZ7_99DfEFei
   udp: true
 - name: 🇫🇮 FI 03 - hellok
   type: vmess
@@ -28,7 +28,43 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 107.149.35.6
+  servername: ''
+- name: 🇫🇮 FI 04 - hellok
+  type: ss
+  server: 107.149.35.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇮 FI 05 - hellok
+  type: vmess
+  server: 107.149.35.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇮 FI 06 - hellok
+  type: vmess
+  server: 107.149.35.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇫🇮 FI 07 - hellok
+  type: ss
+  server: 65.109.214.14
+  port: 3036
+  cipher: chacha20-ietf-poly1305
+  password: oEIwqvy6WfbQ6Yze4IOb_16U-obRWY6w
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -37,6 +73,10 @@ proxy-groups:
   - 🇫🇮 FI 01 - hellok
   - 🇫🇮 FI 02 - hellok
   - 🇫🇮 FI 03 - hellok
+  - 🇫🇮 FI 04 - hellok
+  - 🇫🇮 FI 05 - hellok
+  - 🇫🇮 FI 06 - hellok
+  - 🇫🇮 FI 07 - hellok
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -45,5 +85,9 @@ proxy-groups:
   - 🇫🇮 FI 01 - hellok
   - 🇫🇮 FI 02 - hellok
   - 🇫🇮 FI 03 - hellok
+  - 🇫🇮 FI 04 - hellok
+  - 🇫🇮 FI 05 - hellok
+  - 🇫🇮 FI 06 - hellok
+  - 🇫🇮 FI 07 - hellok
 rules:
 - MATCH,PROXIES

@@ -17,7 +17,7 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇹🇲 TM 02 - hellok
   type: vmess
-  server: 212.60.154.17
+  server: 212.60.154.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -25,7 +25,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇹🇲 TM 03 - hellok
   type: vmess
   server: 212.60.154.15
@@ -37,24 +37,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇲 TM 04 - hellok
-  type: vmess
-  server: 212.60.154.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇲 TM 05 - hellok
-  type: ss
-  server: 212.60.154.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -63,8 +45,6 @@ proxy-groups:
   - 🇹🇲 TM 01 - hellok
   - 🇹🇲 TM 02 - hellok
   - 🇹🇲 TM 03 - hellok
-  - 🇹🇲 TM 04 - hellok
-  - 🇹🇲 TM 05 - hellok
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -73,7 +53,5 @@ proxy-groups:
   - 🇹🇲 TM 01 - hellok
   - 🇹🇲 TM 02 - hellok
   - 🇹🇲 TM 03 - hellok
-  - 🇹🇲 TM 04 - hellok
-  - 🇹🇲 TM 05 - hellok
 rules:
 - MATCH,PROXIES
