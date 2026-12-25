@@ -6,9 +6,23 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - hellok
   type: vless
-  server: 172.66.40.229
-  port: 2096
-  uuid: 4574ff5c-01b6-4eb2-a32a-aaaef69a3d62
+  server: www.wto.org
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xx.jimobenpao.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: 🌐 其他地区 (Other) 02 - hellok
+  type: vless
+  server: 104.17.70.206
+  port: 8443
+  uuid: bb92a111-892e-48a9-ab64-18e263edd643
   udp: true
   tls: true
   skip-cert-verify: true
@@ -18,65 +32,35 @@ proxies:
     path: /
     headers:
       Host: freenettunneling.sahanwickraramasinghe.tech
-- name: 🌐 其他地区 (Other) 02 - hellok
-  type: vless
-  server: bestcf.030101.xyz
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xx.jimobenpao.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
 - name: 🌐 其他地区 (Other) 03 - hellok
-  type: vmess
-  server: 104.17.0.1
-  port: 80
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ws?ed=2048
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 (Other) 04 - hellok
-  type: vmess
-  server: 104.16.0.1
-  port: 80
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 (Other) 05 - hellok
   type: vless
-  server: 104.21.89.251
+  server: 188.114.99.0
   port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xx.jimobenpao.com
+  servername: jp3.yohototo.top
   network: ws
   ws-opts:
-    path: /
+    path: tyxyws
     headers:
-      Host: xx.jimobenpao.com
-- name: 🌐 其他地区 (Other) 06 - hellok
+      Host: jp3.yohototo.top
+- name: 🌐 其他地区 (Other) 04 - hellok
+  type: vless
+  server: 104.16.230.132
+  port: 443
+  uuid: 73cb2e66-0fe3-463d-96b5-ddc2ffbb7050
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: lay-prairie-corporation-lines.trycloudflare.com
+  network: ws
+  ws-opts:
+    path: /AXiiovrXQp
+    headers:
+      Host: lay-prairie-corporation-lines.trycloudflare.com
+- name: 🌐 其他地区 (Other) 05 - hellok
   type: vless
   server: cloudflare.182682.xyz
   port: 443
@@ -90,23 +74,9 @@ proxies:
     path: /
     headers:
       Host: xx.jimobenpao.com
-- name: 🌐 其他地区 (Other) 07 - hellok
+- name: 🌐 其他地区 (Other) 06 - hellok
   type: vless
-  server: 172.67.156.147
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws#TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 08 - hellok
-  type: vless
-  server: 104.17.136.107
+  server: 172.64.145.110
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -129,8 +99,6 @@ proxy-groups:
   - 🌐 其他地区 (Other) 04 - hellok
   - 🌐 其他地区 (Other) 05 - hellok
   - 🌐 其他地区 (Other) 06 - hellok
-  - 🌐 其他地区 (Other) 07 - hellok
-  - 🌐 其他地区 (Other) 08 - hellok
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -142,7 +110,5 @@ proxy-groups:
   - 🌐 其他地区 (Other) 04 - hellok
   - 🌐 其他地区 (Other) 05 - hellok
   - 🌐 其他地区 (Other) 06 - hellok
-  - 🌐 其他地区 (Other) 07 - hellok
-  - 🌐 其他地区 (Other) 08 - hellok
 rules:
 - MATCH,PROXIES
