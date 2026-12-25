@@ -13,17 +13,6 @@ proxies:
   udp: true
 - name: 🇱🇰 LK 02 - hellok
   type: vmess
-  server: 95.134.118.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇰 LK 03 - hellok
-  type: vmess
   server: 95.134.118.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -32,15 +21,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇱🇰 LK 04 - hellok
-  type: ss
-  server: 95.134.118.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇱🇰 LK 05 - hellok
+  servername: xmfhlpy.com
+- name: 🇱🇰 LK 03 - hellok
   type: vmess
   server: 95.134.118.15
   port: 11371
@@ -51,7 +33,18 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇱🇰 LK 06 - hellok
+- name: 🇱🇰 LK 04 - hellok
+  type: vmess
+  server: 95.134.118.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇱🇰 LK 05 - hellok
   type: vmess
   server: 95.134.118.8
   port: 1270
@@ -62,6 +55,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
+- name: 🇱🇰 LK 06 - hellok
+  type: vmess
+  server: 95.134.118.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇱🇰 LK 07 - hellok
   type: vmess
   server: 95.134.118.8
@@ -74,19 +78,15 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇱🇰 LK 08 - hellok
-  type: vmess
-  server: 95.134.118.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 95.134.118.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 - name: 🇱🇰 LK 09 - hellok
   type: vmess
-  server: 158.173.246.98
+  server: 95.134.118.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -97,7 +97,7 @@ proxies:
   servername: ''
 - name: 🇱🇰 LK 10 - hellok
   type: vmess
-  server: 95.134.118.6
+  server: 158.173.246.98
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -108,7 +108,7 @@ proxies:
   servername: ''
 - name: 🇱🇰 LK 11 - hellok
   type: vmess
-  server: 95.134.118.15
+  server: 95.134.118.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -119,8 +119,8 @@ proxies:
   servername: ''
 - name: 🇱🇰 LK 12 - hellok
   type: vmess
-  server: 95.134.118.15
-  port: 11371
+  server: 95.134.118.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -130,7 +130,18 @@ proxies:
   servername: ''
 - name: 🇱🇰 LK 13 - hellok
   type: vmess
-  server: 95.134.118.6
+  server: 95.134.118.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇱🇰 LK 14 - hellok
+  type: vmess
+  server: 158.173.246.98
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -157,6 +168,7 @@ proxy-groups:
   - 🇱🇰 LK 11 - hellok
   - 🇱🇰 LK 12 - hellok
   - 🇱🇰 LK 13 - hellok
+  - 🇱🇰 LK 14 - hellok
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -175,5 +187,6 @@ proxy-groups:
   - 🇱🇰 LK 11 - hellok
   - 🇱🇰 LK 12 - hellok
   - 🇱🇰 LK 13 - hellok
+  - 🇱🇰 LK 14 - hellok
 rules:
 - MATCH,PROXIES

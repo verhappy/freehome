@@ -5,16 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇲🇽 MX 01 - hellok
-  type: vmess
-  server: 151.242.20.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 151.242.20.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇲🇽 MX 02 - hellok
   type: ss
   server: 151.242.20.9
@@ -42,7 +38,7 @@ proxies:
   servername: ''
 - name: 🇲🇽 MX 05 - hellok
   type: vmess
-  server: 151.242.20.24
+  server: 151.242.20.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -52,8 +48,15 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇲🇽 MX 06 - hellok
+  type: ss
+  server: 151.242.20.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇽 MX 07 - hellok
   type: vmess
-  server: 151.242.20.33
+  server: 151.242.20.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -62,13 +65,28 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇲🇽 MX 07 - hellok
-  type: ss
-  server: 151.242.20.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇲🇽 MX 08 - hellok
+  type: vmess
+  server: 151.242.20.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇲🇽 MX 09 - hellok
+  type: vmess
+  server: 151.242.20.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -81,6 +99,8 @@ proxy-groups:
   - 🇲🇽 MX 05 - hellok
   - 🇲🇽 MX 06 - hellok
   - 🇲🇽 MX 07 - hellok
+  - 🇲🇽 MX 08 - hellok
+  - 🇲🇽 MX 09 - hellok
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -93,5 +113,7 @@ proxy-groups:
   - 🇲🇽 MX 05 - hellok
   - 🇲🇽 MX 06 - hellok
   - 🇲🇽 MX 07 - hellok
+  - 🇲🇽 MX 08 - hellok
+  - 🇲🇽 MX 09 - hellok
 rules:
 - MATCH,PROXIES
