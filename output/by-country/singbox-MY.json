@@ -7,7 +7,10 @@
       "outbounds": [
         "auto",
         "🇲🇾 MY 01 - hellok",
-        "🇲🇾 MY 02 - hellok"
+        "🇲🇾 MY 02 - hellok",
+        "🇲🇾 MY 03 - hellok",
+        "🇲🇾 MY 04 - hellok",
+        "🇲🇾 MY 05 - hellok"
       ]
     },
     {
@@ -15,7 +18,10 @@
       "tag": "auto",
       "outbounds": [
         "🇲🇾 MY 01 - hellok",
-        "🇲🇾 MY 02 - hellok"
+        "🇲🇾 MY 02 - hellok",
+        "🇲🇾 MY 03 - hellok",
+        "🇲🇾 MY 04 - hellok",
+        "🇲🇾 MY 05 - hellok"
       ],
       "url": "https://www.google.com/generate_204"
     },

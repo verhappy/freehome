@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - hellok
   type: vless
-  server: 104.18.9.55
+  server: 104.18.40.199
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -29,52 +29,24 @@ proxies:
   servername: freenettunneling.sahanwickraramasinghe.tech
   network: ws
   ws-opts:
-    path: /
+    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
     headers:
       Host: freenettunneling.sahanwickraramasinghe.tech
 - name: 🌐 其他地区 (Other) 03 - hellok
   type: vless
-  server: 104.17.70.206
-  port: 8443
-  uuid: bb92a111-892e-48a9-ab64-18e263edd643
+  server: 172.67.156.147
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: freenettunneling.sahanwickraramasinghe.tech
+  servername: jp3.yohototo.top
   network: ws
   ws-opts:
-    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
+    path: /tyxyws?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
     headers:
-      Host: freenettunneling.sahanwickraramasinghe.tech
+      Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 04 - hellok
-  type: vless
-  server: 104.16.180.112
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xx.jimobenpao.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- name: 🌐 其他地区 (Other) 05 - hellok
-  type: vless
-  server: 104.17.136.107
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xx.jimobenpao.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- name: 🌐 其他地区 (Other) 06 - hellok
   type: vless
   server: 104.18.94.107
   port: 443
@@ -88,9 +60,25 @@ proxies:
     path: /
     headers:
       Host: xx.jimobenpao.com
-- name: 🌐 其他地区 (Other) 07 - hellok
+- name: 🌐 其他地区 (Other) 05 - hellok
+  type: vmess
+  server: 188.114.96.3
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: v2ray1.dozapp.xyz
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: 🌐 其他地区 (Other) 06 - hellok
   type: vless
-  server: www.hltv.org
+  server: 172.64.150.17
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -113,7 +101,6 @@ proxy-groups:
   - 🌐 其他地区 (Other) 04 - hellok
   - 🌐 其他地区 (Other) 05 - hellok
   - 🌐 其他地区 (Other) 06 - hellok
-  - 🌐 其他地区 (Other) 07 - hellok
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -125,6 +112,5 @@ proxy-groups:
   - 🌐 其他地区 (Other) 04 - hellok
   - 🌐 其他地区 (Other) 05 - hellok
   - 🌐 其他地区 (Other) 06 - hellok
-  - 🌐 其他地区 (Other) 07 - hellok
 rules:
 - MATCH,PROXIES
