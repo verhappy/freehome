@@ -6,17 +6,6 @@ log-level: info
 proxies:
 - name: 🇧🇩 BD 01 - hellok
   type: vmess
-  server: 155.117.215.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇩 BD 02 - hellok
-  type: vmess
   server: 155.117.215.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -25,11 +14,22 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇧🇩 BD 03 - hellok
+  servername: xmfhlpy.com
+- name: 🇧🇩 BD 02 - hellok
   type: vmess
   server: 155.117.215.8
   port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇧🇩 BD 03 - hellok
+  type: vmess
+  server: 155.117.215.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -39,17 +39,6 @@ proxies:
   servername: ''
 - name: 🇧🇩 BD 04 - hellok
   type: vmess
-  server: 155.117.215.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇩 BD 05 - hellok
-  type: vmess
   server: 155.117.215.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -58,8 +47,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇧🇩 BD 06 - hellok
+  servername: ''
+- name: 🇧🇩 BD 05 - hellok
   type: vmess
   server: 155.117.215.8
   port: 1270
@@ -70,6 +59,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
+- name: 🇧🇩 BD 06 - hellok
+  type: vmess
+  server: 155.117.215.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇧🇩 BD 07 - hellok
   type: vmess
   server: 155.117.215.8
@@ -91,19 +91,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 155.117.215.17
 - name: 🇧🇩 BD 09 - hellok
-  type: vmess
-  server: 155.117.215.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇩 BD 10 - hellok
   type: vmess
   server: 155.117.215.17
   port: 1270
@@ -113,7 +102,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 155.117.215.17
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -128,7 +117,6 @@ proxy-groups:
   - 🇧🇩 BD 07 - hellok
   - 🇧🇩 BD 08 - hellok
   - 🇧🇩 BD 09 - hellok
-  - 🇧🇩 BD 10 - hellok
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -143,6 +131,5 @@ proxy-groups:
   - 🇧🇩 BD 07 - hellok
   - 🇧🇩 BD 08 - hellok
   - 🇧🇩 BD 09 - hellok
-  - 🇧🇩 BD 10 - hellok
 rules:
 - MATCH,PROXIES
