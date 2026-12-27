@@ -12,6 +12,108 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇧🇷 BR 02 - hellok
+  type: ss
+  server: 151.244.213.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 03 - hellok
+  type: vmess
+  server: 151.244.213.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.62
+- name: 🇧🇷 BR 04 - hellok
+  type: vmess
+  server: 151.244.213.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.53
+- name: 🇧🇷 BR 05 - hellok
+  type: vmess
+  server: 151.244.213.44
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇷 BR 06 - hellok
+  type: vmess
+  server: 151.244.213.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.53
+- name: 🇧🇷 BR 07 - hellok
+  type: vmess
+  server: 151.244.213.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.33
+- name: 🇧🇷 BR 08 - hellok
+  type: ss
+  server: 151.244.213.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 09 - hellok
+  type: vmess
+  server: 151.244.213.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.42
+- name: 🇧🇷 BR 10 - hellok
+  type: vmess
+  server: 151.244.213.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.60
+- name: 🇧🇷 BR 11 - hellok
+  type: vmess
+  server: 151.244.213.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.60
+- name: 🇧🇷 BR 12 - hellok
   type: vmess
   server: 151.244.213.51
   port: 11371
@@ -22,14 +124,29 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.244.213.51
-- name: 🇧🇷 BR 03 - hellok
-  type: ss
-  server: 151.244.213.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇷 BR 13 - hellok
+  type: vmess
+  server: 151.244.213.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-- name: 🇧🇷 BR 04 - hellok
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.60
+- name: 🇧🇷 BR 14 - hellok
+  type: vmess
+  server: 151.244.213.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.42
+- name: 🇧🇷 BR 15 - hellok
   type: vmess
   server: 151.244.213.33
   port: 11371
@@ -40,7 +157,25 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇧🇷 BR 05 - hellok
+- name: 🇧🇷 BR 16 - hellok
+  type: vmess
+  server: 151.244.213.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.33
+- name: 🇧🇷 BR 17 - hellok
+  type: ss
+  server: 151.244.213.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 18 - hellok
   type: vmess
   server: 151.244.213.42
   port: 11371
@@ -50,10 +185,17 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.244.213.42
-- name: 🇧🇷 BR 06 - hellok
+  servername: xmfhlpy.com
+- name: 🇧🇷 BR 19 - hellok
+  type: ss
+  server: 151.244.213.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 20 - hellok
   type: vmess
-  server: 151.244.213.60
+  server: 151.244.213.42
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -61,8 +203,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.244.213.60
-- name: 🇧🇷 BR 07 - hellok
+  servername: ''
+- name: 🇧🇷 BR 21 - hellok
   type: vmess
   server: 151.244.213.51
   port: 11371
@@ -73,158 +215,20 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.244.213.51
-- name: 🇧🇷 BR 08 - hellok
-  type: vmess
-  server: 151.244.213.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.42
-- name: 🇧🇷 BR 09 - hellok
-  type: vmess
-  server: 151.244.213.60
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.60
-- name: 🇧🇷 BR 10 - hellok
-  type: vmess
-  server: 151.244.213.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇷 BR 11 - hellok
-  type: ss
-  server: 151.244.213.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇷 BR 12 - hellok
-  type: vmess
-  server: 151.244.213.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇷 BR 13 - hellok
-  type: vmess
-  server: 151.244.213.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.62
-- name: 🇧🇷 BR 14 - hellok
-  type: vmess
-  server: 151.244.213.60
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇷 BR 15 - hellok
-  type: ss
-  server: 151.244.213.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇷 BR 16 - hellok
-  type: vmess
-  server: 151.244.213.53
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇷 BR 17 - hellok
-  type: vmess
-  server: 151.244.213.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.62
-- name: 🇧🇷 BR 18 - hellok
-  type: ss
-  server: 151.244.213.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇷 BR 19 - hellok
-  type: vmess
-  server: 151.244.213.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.26
-- name: 🇧🇷 BR 20 - hellok
-  type: vmess
-  server: 151.244.213.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.62
-- name: 🇧🇷 BR 21 - hellok
-  type: vmess
-  server: 151.244.213.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.35
 - name: 🇧🇷 BR 22 - hellok
-  type: ss
-  server: 151.244.213.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 151.244.213.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.62
 - name: 🇧🇷 BR 23 - hellok
   type: vmess
-  server: 151.245.115.8
+  server: 151.244.213.62
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -232,79 +236,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.245.115.8
+  servername: ''
 - name: 🇧🇷 BR 24 - hellok
   type: vmess
-  server: 151.244.213.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.24
-- name: 🇧🇷 BR 25 - hellok
-  type: vmess
-  server: 151.244.213.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇷 BR 26 - hellok
-  type: vmess
-  server: 151.244.213.51
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇷 BR 27 - hellok
-  type: vmess
-  server: 151.244.213.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇷 BR 28 - hellok
-  type: ss
-  server: 151.244.213.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇷 BR 29 - hellok
-  type: vmess
-  server: 151.244.213.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.24
-- name: 🇧🇷 BR 30 - hellok
-  type: ss
-  server: 151.244.213.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇷 BR 31 - hellok
-  type: vmess
-  server: 151.244.213.26
+  server: 103.14.27.207
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -312,14 +247,32 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.244.213.26
-- name: 🇧🇷 BR 32 - hellok
+  servername: None
+- name: 🇧🇷 BR 25 - hellok
+  type: ss
+  server: 103.14.27.77
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 26 - hellok
   type: ss
   server: 103.14.27.239
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇧🇷 BR 27 - hellok
+  type: vmess
+  server: 103.88.232.55
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -352,11 +305,6 @@ proxy-groups:
   - 🇧🇷 BR 25 - hellok
   - 🇧🇷 BR 26 - hellok
   - 🇧🇷 BR 27 - hellok
-  - 🇧🇷 BR 28 - hellok
-  - 🇧🇷 BR 29 - hellok
-  - 🇧🇷 BR 30 - hellok
-  - 🇧🇷 BR 31 - hellok
-  - 🇧🇷 BR 32 - hellok
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -389,10 +337,5 @@ proxy-groups:
   - 🇧🇷 BR 25 - hellok
   - 🇧🇷 BR 26 - hellok
   - 🇧🇷 BR 27 - hellok
-  - 🇧🇷 BR 28 - hellok
-  - 🇧🇷 BR 29 - hellok
-  - 🇧🇷 BR 30 - hellok
-  - 🇧🇷 BR 31 - hellok
-  - 🇧🇷 BR 32 - hellok
 rules:
 - MATCH,PROXIES

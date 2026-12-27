@@ -5,6 +5,17 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇰 SK 01 - hellok
+  type: vmess
+  server: 178.83.150.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇰 SK 02 - hellok
   type: vless
   server: 196.245.153.111
   port: 443
@@ -16,9 +27,20 @@ proxies:
     public-key: 9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc
   servername: 76574ct.nl8.h1clayd.click
   client-fingerprint: chrome
-- name: 🇸🇰 SK 02 - hellok
+- name: 🇸🇰 SK 03 - hellok
   type: vmess
-  server: 178.83.150.8
+  server: 178.83.150.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇰 SK 04 - hellok
+  type: vmess
+  server: 217.79.119.67
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -34,6 +56,8 @@ proxy-groups:
   - AUTO
   - 🇸🇰 SK 01 - hellok
   - 🇸🇰 SK 02 - hellok
+  - 🇸🇰 SK 03 - hellok
+  - 🇸🇰 SK 04 - hellok
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -41,5 +65,7 @@ proxy-groups:
   proxies:
   - 🇸🇰 SK 01 - hellok
   - 🇸🇰 SK 02 - hellok
+  - 🇸🇰 SK 03 - hellok
+  - 🇸🇰 SK 04 - hellok
 rules:
 - MATCH,PROXIES
