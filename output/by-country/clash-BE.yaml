@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇧🇪 BE 01 - hellok
   type: vmess
-  server: 82.152.192.94
+  server: 82.152.192.161
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -14,10 +14,17 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇧🇪 BE 02 - hellok
+  type: ss
+  server: 188.191.111.29
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇪 BE 03 - hellok
   type: vmess
-  server: 82.152.192.64
+  server: 82.152.192.50
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -26,20 +33,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇧🇪 BE 03 - hellok
-  type: vmess
-  server: 82.152.192.118
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.118
 - name: 🇧🇪 BE 04 - hellok
   type: vmess
-  server: 188.191.111.26
+  server: 82.152.192.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -50,104 +46,16 @@ proxies:
   servername: None
 - name: 🇧🇪 BE 05 - hellok
   type: vmess
-  server: 82.152.192.233
-  port: 1270
+  server: 82.152.192.207
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.152.192.233
+  servername: ''
 - name: 🇧🇪 BE 06 - hellok
-  type: vmess
-  server: 82.152.192.50
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.50
-- name: 🇧🇪 BE 07 - hellok
-  type: vmess
-  server: 82.152.192.231
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 08 - hellok
-  type: vmess
-  server: 188.191.111.48
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 188.191.111.48
-- name: 🇧🇪 BE 09 - hellok
-  type: vmess
-  server: 82.152.192.151
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.151
-- name: 🇧🇪 BE 10 - hellok
-  type: vmess
-  server: 188.191.111.58
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 11 - hellok
-  type: vmess
-  server: 82.152.192.92
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 12 - hellok
-  type: vmess
-  server: 82.152.192.45
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 13 - hellok
-  type: vmess
-  server: 188.191.111.46
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 14 - hellok
   type: vmess
   server: 188.191.111.26
   port: 11371
@@ -157,96 +65,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 188.191.111.26
-- name: 🇧🇪 BE 15 - hellok
-  type: vmess
-  server: 82.152.192.108
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
   servername: None
-- name: 🇧🇪 BE 16 - hellok
-  type: vmess
-  server: 82.152.192.225
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 17 - hellok
-  type: vmess
-  server: 82.152.192.92
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.92
-- name: 🇧🇪 BE 18 - hellok
-  type: vmess
-  server: 82.152.192.201
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.201
-- name: 🇧🇪 BE 19 - hellok
-  type: vmess
-  server: 82.152.192.110
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.110
-- name: 🇧🇪 BE 20 - hellok
-  type: vmess
-  server: 82.152.192.151
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 21 - hellok
-  type: vmess
-  server: 82.152.192.183
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.183
-- name: 🇧🇪 BE 22 - hellok
-  type: vmess
-  server: 82.152.192.38
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 23 - hellok
+- name: 🇧🇪 BE 07 - hellok
   type: vmess
   server: 82.152.192.183
   port: 11371
@@ -257,31 +77,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇧🇪 BE 24 - hellok
+- name: 🇧🇪 BE 08 - hellok
   type: vmess
-  server: 82.152.192.207
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 25 - hellok
-  type: vmess
-  server: 82.152.192.191
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.191
-- name: 🇧🇪 BE 26 - hellok
-  type: vmess
-  server: 82.152.192.207
+  server: 82.152.192.183
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -290,16 +88,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇧🇪 BE 27 - hellok
-  type: ss
-  server: 82.152.192.39
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇪 BE 28 - hellok
+- name: 🇧🇪 BE 09 - hellok
   type: vmess
-  server: 188.191.111.18
+  server: 82.152.192.66
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -307,8 +98,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 29 - hellok
+  servername: ''
+- name: 🇧🇪 BE 10 - hellok
   type: vmess
   server: 188.191.111.6
   port: 11371
@@ -319,9 +110,16 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇧🇪 BE 30 - hellok
+- name: 🇧🇪 BE 11 - hellok
+  type: ss
+  server: 82.152.192.39
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇪 BE 12 - hellok
   type: vmess
-  server: 82.152.192.31
+  server: 188.191.111.58
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -330,31 +128,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇧🇪 BE 31 - hellok
+- name: 🇧🇪 BE 13 - hellok
   type: vmess
-  server: 82.152.192.79
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 32 - hellok
-  type: vmess
-  server: 82.152.192.217
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.217
-- name: 🇧🇪 BE 33 - hellok
-  type: vmess
-  server: 82.152.192.191
+  server: 82.152.192.207
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -363,9 +139,20 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇧🇪 BE 34 - hellok
+- name: 🇧🇪 BE 14 - hellok
   type: vmess
-  server: 82.152.192.201
+  server: 82.152.192.45
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 15 - hellok
+  type: vmess
+  server: 82.152.192.153
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -374,23 +161,31 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇧🇪 BE 35 - hellok
-  type: ss
-  server: 82.152.192.87
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇪 BE 36 - hellok
-  type: ss
-  server: 188.191.111.49
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇪 BE 37 - hellok
+- name: 🇧🇪 BE 16 - hellok
   type: vmess
-  server: 82.152.192.177
+  server: 82.152.192.231
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.231
+- name: 🇧🇪 BE 17 - hellok
+  type: vmess
+  server: 82.152.192.183
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.183
+- name: 🇧🇪 BE 18 - hellok
+  type: vmess
+  server: 188.191.111.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -398,19 +193,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 38 - hellok
-  type: vmess
-  server: 82.152.192.161
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 39 - hellok
+  servername: None
+- name: 🇧🇪 BE 19 - hellok
   type: vmess
   server: 82.152.192.64
   port: 11371
@@ -421,9 +205,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 82.152.192.64
-- name: 🇧🇪 BE 40 - hellok
+- name: 🇧🇪 BE 20 - hellok
   type: vmess
-  server: 82.152.192.167
+  server: 82.152.192.108
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -432,16 +216,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇧🇪 BE 41 - hellok
-  type: ss
-  server: 188.191.111.39
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇪 BE 42 - hellok
+- name: 🇧🇪 BE 21 - hellok
   type: vmess
-  server: 82.152.192.118
+  server: 82.152.192.225
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -450,9 +227,20 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇧🇪 BE 43 - hellok
+- name: 🇧🇪 BE 22 - hellok
   type: vmess
-  server: 82.152.192.21
+  server: 82.152.192.249
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 23 - hellok
+  type: vmess
+  server: 188.191.111.46
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -460,8 +248,63 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.152.192.21
-- name: 🇧🇪 BE 44 - hellok
+  servername: ''
+- name: 🇧🇪 BE 24 - hellok
+  type: vmess
+  server: 188.191.111.38
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: /?Telegram---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP
+- name: 🇧🇪 BE 25 - hellok
+  type: vmess
+  server: 82.152.192.177
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 26 - hellok
+  type: vmess
+  server: 82.152.192.92
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.92
+- name: 🇧🇪 BE 27 - hellok
+  type: vmess
+  server: 82.152.192.50
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.50
+- name: 🇧🇪 BE 28 - hellok
+  type: vmess
+  server: 82.152.192.231
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 29 - hellok
   type: vmess
   server: 82.152.192.207
   port: 11371
@@ -472,7 +315,124 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 82.152.192.207
-- name: 🇧🇪 BE 45 - hellok
+- name: 🇧🇪 BE 30 - hellok
+  type: vmess
+  server: 82.152.192.161
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.161
+- name: 🇧🇪 BE 31 - hellok
+  type: vmess
+  server: 188.191.111.18
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 32 - hellok
+  type: ss
+  server: 188.191.111.49
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇪 BE 33 - hellok
+  type: vmess
+  server: 82.152.192.38
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 34 - hellok
+  type: vmess
+  server: 82.152.192.225
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.225
+- name: 🇧🇪 BE 35 - hellok
+  type: vmess
+  server: 82.152.192.201
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 36 - hellok
+  type: vmess
+  server: 82.152.192.191
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 37 - hellok
+  type: vmess
+  server: 188.191.111.16
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 38 - hellok
+  type: vmess
+  server: 82.152.192.52
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 39 - hellok
+  type: vmess
+  server: 82.152.192.31
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 40 - hellok
+  type: vmess
+  server: 82.152.192.118
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.118
+- name: 🇧🇪 BE 41 - hellok
   type: vmess
   server: 82.152.192.43
   port: 11371
@@ -483,6 +443,50 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇧🇪 BE 42 - hellok
+  type: vmess
+  server: 82.152.192.201
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.201
+- name: 🇧🇪 BE 43 - hellok
+  type: vmess
+  server: 82.152.192.167
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 44 - hellok
+  type: vmess
+  server: 82.152.192.110
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.110
+- name: 🇧🇪 BE 45 - hellok
+  type: vmess
+  server: 82.152.192.167
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.167
 - name: 🇧🇪 BE 46 - hellok
   type: vmess
   server: 188.191.111.48
@@ -496,7 +500,7 @@ proxies:
   servername: None
 - name: 🇧🇪 BE 47 - hellok
   type: vmess
-  server: 188.191.111.38
+  server: 82.152.192.79
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -504,10 +508,28 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: /?Telegram---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP
+  servername: None
 - name: 🇧🇪 BE 48 - hellok
+  type: ss
+  server: 82.152.192.87
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇪 BE 49 - hellok
   type: vmess
-  server: 82.152.192.66
+  server: 82.152.192.94
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 50 - hellok
+  type: vmess
+  server: 82.152.192.118
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -516,7 +538,29 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇧🇪 BE 49 - hellok
+- name: 🇧🇪 BE 51 - hellok
+  type: vmess
+  server: 82.152.192.92
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 52 - hellok
+  type: vmess
+  server: 82.152.192.233
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.233
+- name: 🇧🇪 BE 53 - hellok
   type: vmess
   server: 82.152.192.108
   port: 11371
@@ -527,18 +571,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇧🇪 BE 50 - hellok
-  type: vmess
-  server: 188.191.111.16
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 51 - hellok
+- name: 🇧🇪 BE 54 - hellok
   type: vmess
   server: 188.191.111.18
   port: 1270
@@ -548,50 +581,21 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 52 - hellok
-  type: ss
-  server: 188.191.111.29
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇪 BE 53 - hellok
-  type: vmess
-  server: 82.152.192.225
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.225
-- name: 🇧🇪 BE 54 - hellok
-  type: vmess
-  server: 82.152.192.153
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇧🇪 BE 55 - hellok
   type: vmess
-  server: 82.152.192.161
-  port: 1270
+  server: 82.152.192.151
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.152.192.161
+  servername: None
 - name: 🇧🇪 BE 56 - hellok
   type: vmess
-  server: 188.191.111.36
+  server: 82.152.192.64
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -600,83 +604,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇧🇪 BE 57 - hellok
-  type: vmess
-  server: 82.152.192.52
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 58 - hellok
-  type: vmess
-  server: 82.152.192.231
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.231
-- name: 🇧🇪 BE 59 - hellok
-  type: vmess
-  server: 82.152.192.183
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 60 - hellok
-  type: vmess
-  server: 82.152.192.249
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 61 - hellok
-  type: vmess
-  server: 188.191.111.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 62 - hellok
-  type: vmess
-  server: 82.152.192.50
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 63 - hellok
-  type: vmess
-  server: 82.152.192.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
@@ -738,13 +665,6 @@ proxy-groups:
   - 🇧🇪 BE 54 - hellok
   - 🇧🇪 BE 55 - hellok
   - 🇧🇪 BE 56 - hellok
-  - 🇧🇪 BE 57 - hellok
-  - 🇧🇪 BE 58 - hellok
-  - 🇧🇪 BE 59 - hellok
-  - 🇧🇪 BE 60 - hellok
-  - 🇧🇪 BE 61 - hellok
-  - 🇧🇪 BE 62 - hellok
-  - 🇧🇪 BE 63 - hellok
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -806,12 +726,5 @@ proxy-groups:
   - 🇧🇪 BE 54 - hellok
   - 🇧🇪 BE 55 - hellok
   - 🇧🇪 BE 56 - hellok
-  - 🇧🇪 BE 57 - hellok
-  - 🇧🇪 BE 58 - hellok
-  - 🇧🇪 BE 59 - hellok
-  - 🇧🇪 BE 60 - hellok
-  - 🇧🇪 BE 61 - hellok
-  - 🇧🇪 BE 62 - hellok
-  - 🇧🇪 BE 63 - hellok
 rules:
 - MATCH,PROXIES
