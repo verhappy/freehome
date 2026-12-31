@@ -13,15 +13,15 @@ proxies:
   udp: true
 - name: 🇳🇿 NZ 02 - hellok
   type: vmess
-  server: 62.93.164.113
-  port: 1270
+  server: 151.241.36.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇳🇿 NZ 03 - hellok
   type: vmess
   server: 151.241.36.6
@@ -32,7 +32,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.241.36.6
+  servername: None
 - name: 🇳🇿 NZ 04 - hellok
   type: vmess
   server: 151.241.36.15
@@ -45,28 +45,6 @@ proxies:
   skip-cert-verify: true
   servername: 151.241.36.15
 - name: 🇳🇿 NZ 05 - hellok
-  type: vmess
-  server: 151.241.36.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇳🇿 NZ 06 - hellok
-  type: vmess
-  server: 151.241.36.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇳🇿 NZ 07 - hellok
   type: ss
   server: 151.241.36.9
   port: 19999
@@ -83,8 +61,6 @@ proxy-groups:
   - 🇳🇿 NZ 03 - hellok
   - 🇳🇿 NZ 04 - hellok
   - 🇳🇿 NZ 05 - hellok
-  - 🇳🇿 NZ 06 - hellok
-  - 🇳🇿 NZ 07 - hellok
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -95,7 +71,5 @@ proxy-groups:
   - 🇳🇿 NZ 03 - hellok
   - 🇳🇿 NZ 04 - hellok
   - 🇳🇿 NZ 05 - hellok
-  - 🇳🇿 NZ 06 - hellok
-  - 🇳🇿 NZ 07 - hellok
 rules:
 - MATCH,PROXIES
