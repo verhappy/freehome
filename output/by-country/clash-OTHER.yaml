@@ -6,48 +6,19 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - hellok
   type: vless
-  server: lay-prairie-corporation-lines.trycloudflare.com
-  port: 443
-  uuid: 73cb2e66-0fe3-463d-96b5-ddc2ffbb7050
+  server: 188.114.99.137
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: lay-prairie-corporation-lines.trycloudflare.com
+  servername: site.check-looks.space
   network: ws
   ws-opts:
-    path: /AXiiovrXQp
+    path: /?TELEGRAM---Npv_iR---Npv_iR---Npv_iR---Npv_iR---Npv_iR---Npv_iR---Npv_iR
     headers:
-      Host: lay-prairie-corporation-lines.trycloudflare.com
+      Host: site.check-looks.space
 - name: 🌐 其他地区 (Other) 02 - hellok
-  type: vmess
-  server: 104.18.32.47
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: v2ray1.dozapp.xyz
-  network: ws
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-- name: 🌐 其他地区 (Other) 03 - hellok
-  type: vless
-  server: eu02.123450908.xyz
-  port: 2052
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /rain1226
-    headers:
-      Host: eu02.123450908.xyz
-- name: 🌐 其他地区 (Other) 04 - hellok
   type: vmess
   server: 172.64.155.209
   port: 8443
@@ -63,6 +34,151 @@ proxies:
     path: /lMnsZUN4/
     headers:
       Host: v2ray1.dozapp.xyz
+- name: 🌐 其他地区 (Other) 03 - hellok
+  type: vless
+  server: 188.114.99.137
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=512
+    headers:
+      Host: site.check-looks.space
+- name: 🌐 其他地区 (Other) 04 - hellok
+  type: vless
+  server: 188.114.99.137
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: 🌐 其他地区 (Other) 05 - hellok
+  type: vmess
+  server: 104.17.134.117
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: vmess.lbw666.dpdns.org
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: 🌐 其他地区 (Other) 06 - hellok
+  type: vless
+  server: 172.67.247.113
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=512
+    headers:
+      Host: site.check-looks.space
+- name: 🌐 其他地区 (Other) 07 - hellok
+  type: vless
+  server: 104.16.231.132
+  port: 443
+  uuid: 73cb2e66-0fe3-463d-96b5-ddc2ffbb7050
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: lay-prairie-corporation-lines.trycloudflare.com
+  network: ws
+  ws-opts:
+    path: /AXiiovrXQp
+    headers:
+      Host: lay-prairie-corporation-lines.trycloudflare.com
+- name: 🌐 其他地区 (Other) 08 - hellok
+  type: vless
+  server: 188.114.97.6
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: 🌐 其他地区 (Other) 09 - hellok
+  type: vless
+  server: 188.114.99.137
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: 🌐 其他地区 (Other) 10 - hellok
+  type: vmess
+  server: 104.21.7.133
+  port: 80
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /ws?ed=2048
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: 🌐 其他地区 (Other) 11 - hellok
+  type: vless
+  server: 188.114.97.6
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: 🌐 其他地区 (Other) 12 - hellok
+  type: vmess
+  server: 172.66.203.67
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: vmess.lbw666.dpdns.org
+  network: ws
+  ws-opts:
+    path: /ws?ed=2048
+    headers:
+      Host: vmess.lbw666.dpdns.org
 proxy-groups:
 - name: PROXIES
   type: select
@@ -72,6 +188,14 @@ proxy-groups:
   - 🌐 其他地区 (Other) 02 - hellok
   - 🌐 其他地区 (Other) 03 - hellok
   - 🌐 其他地区 (Other) 04 - hellok
+  - 🌐 其他地区 (Other) 05 - hellok
+  - 🌐 其他地区 (Other) 06 - hellok
+  - 🌐 其他地区 (Other) 07 - hellok
+  - 🌐 其他地区 (Other) 08 - hellok
+  - 🌐 其他地区 (Other) 09 - hellok
+  - 🌐 其他地区 (Other) 10 - hellok
+  - 🌐 其他地区 (Other) 11 - hellok
+  - 🌐 其他地区 (Other) 12 - hellok
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -81,5 +205,13 @@ proxy-groups:
   - 🌐 其他地区 (Other) 02 - hellok
   - 🌐 其他地区 (Other) 03 - hellok
   - 🌐 其他地区 (Other) 04 - hellok
+  - 🌐 其他地区 (Other) 05 - hellok
+  - 🌐 其他地区 (Other) 06 - hellok
+  - 🌐 其他地区 (Other) 07 - hellok
+  - 🌐 其他地区 (Other) 08 - hellok
+  - 🌐 其他地区 (Other) 09 - hellok
+  - 🌐 其他地区 (Other) 10 - hellok
+  - 🌐 其他地区 (Other) 11 - hellok
+  - 🌐 其他地区 (Other) 12 - hellok
 rules:
 - MATCH,PROXIES
